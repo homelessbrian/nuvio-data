@@ -1,0 +1,54 @@
+name: Genre file for Tidy View
+
+# Once a week (and whenever you press Run workflow): makes the file the app's On Demand Tidy View
+# uses to sort a whole catalog into genres in seconds (scripts/genres.py), and copies it to the R2
+# bucket our apps read through the livetv-cloud Worker. Nothing is saved in this repo.
+# Secrets: TMDB_KEY (a TMDB API key), and the R2 ones the sports jobs use.
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: genres
+  cancel-in-progress: false
+
+jobs:
+  genres:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Make the genre file
+        env:
+          TMDB_KEY: ${{ secrets.TMDB_KEY }}
+        run: python scripts/genres.py
+
+      - name: Copy it to R2
+        env:
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ${{ vars.R2_BUCKET }}
+        run: |
+          if [ -z "$R2_ACCESS_KEY_ID" ] || [ -z "$R2_SECRET_ACCESS_KEY" ] || [ -z "$R2_ENDPOINT" ]; then
+            echo "::error::Add the R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY and R2_ENDPOINT secrets first."
+            exit 1
+          fi
+          export AWS_ACCESS_KEY_ID="$R2_ACCESS_KEY_ID" AWS_SECRET_ACCESS_KEY="$R2_SECRET_ACCESS_KEY"
+          export AWS_DEFAULT_REGION=auto AWS_EC2_METADATA_DISABLED=true
+          export AWS_REQUEST_CHECKSUM_CALCULATION=when_required AWS_RESPONSE_CHECKSUM_VALIDATION=when_required
+          S3="aws s3 --endpoint-url ${R2_ENDPOINT%/} --only-show-errors"
+          BUCKET="${R2_BUCKET:-nuvio-sports}"
+          # The big file first, the index last: the app only downloads the file once the index says it changed.
+          $S3 cp genres/tmdb.tsv.gz "s3://$BUCKET/genres/tmdb.tsv.gz" --content-type "application/gzip" --cache-control "no-cache"
+          $S3 cp genres/index.json "s3://$BUCKET/genres/index.json" --content-type "application/json; charset=utf-8" --cache-control "no-cache"
+          echo "Copied the genre file to R2."

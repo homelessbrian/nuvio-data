@@ -35,6 +35,14 @@ What the app reads:
   country, birth date, height, photo, short bio), one file per team plus `index.json`. Filled a few
   dozen teams at a time and refreshed weekly; the team page in the app shows them.
 
+## genres/ (On Demand's Tidy View)
+
+`.github/workflows/genres.yml` runs once a week (or press Run workflow) and makes
+`genres/tmdb.tsv.gz`: the genres of the most watched movies and shows on TMDB (about 150,000
+titles), plus `genres/index.json` saying when it was made. The app downloads it once and sorts a
+whole IPTV catalog into genres in a few seconds. Only kept in R2 (never in this repo). Needs the
+`TMDB_KEY` secret (a TMDB API key) and the R2 secrets.
+
 ## R2 copy (what our apps read)
 
 Our apps read the `sportsdb/`, `espn/` and `football/` files from the Cloudflare R2 bucket
