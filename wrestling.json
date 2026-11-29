@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-11-27",
-  "to": "2026-12-12"
+  "from": "2026-11-28",
+  "to": "2026-12-13"
  },
  "leagues": [
   {
@@ -51,28 +51,6 @@
   }
  ],
  "events": [
-  {
-   "id": "2620176",
-   "league": "aew",
-   "name": "Collision #172 Thanksgiving",
-   "start": "2026-11-27T01:00:00Z",
-   "hasTime": true,
-   "venue": "Liberty First Credit Union Arena",
-   "city": null,
-   "country": "United States",
-   "about": null
-  },
-  {
-   "id": "2624420",
-   "league": "wwe",
-   "name": "SmackDown #1423",
-   "start": "2026-11-27T01:00:00Z",
-   "hasTime": true,
-   "venue": "Intrust Bank Arena",
-   "city": null,
-   "country": "United States",
-   "about": null
-  },
   {
    "id": "2619164",
    "league": "boxing",
@@ -187,7 +165,7 @@
     },
     {
      "pos": "",
-     "name": "Artjom Kasparian v Suray Mahmutovic",
+     "name": "Suray Mahmutovic v Delali Miledzi",
      "detail": "Light Heavyweight, 8 rds"
     },
     {
@@ -197,12 +175,12 @@
     },
     {
      "pos": "",
-     "name": "Alex MacMillan v TBA",
+     "name": "Alex MacMillan v Mohamed Amine Abdallah",
      "detail": "Welterweight, 6 rds"
     },
     {
      "pos": "",
-     "name": "Raheem Animashaun v TBA",
+     "name": "Raheem Animashaun v Cristian Ledesma",
      "detail": "Welterweight, 6 rds"
     }
    ],
@@ -451,5 +429,5 @@
    "about": null
   }
  ],
- "generated": "2026-11-28T14:27:09Z"
+ "generated": "2026-11-29T17:58:44Z"
 }
