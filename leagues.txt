@@ -139,3 +139,7 @@ NISA | regions=US | words=NISA, National Independent Soccer Association | minute
 4534 | words=Liga ASOBAL, ASOBAL | minutes=100
 4535 | words=Nemzeti Bajnoksag, Hungarian Handball | minutes=100
 4537 | words=Orlen Superliga, Polish Handball Superliga | minutes=100
+
+# ---- Requested on Discord (2026-11-30): Swedish ice hockey (SHL shown by default outside the US/UK/IE/CA/AU; second tier only for people who follow it)
+4419 | regions=OTHER | words=Swedish Hockey League, SHL, Hockeyserien | minutes=150
+5162 | words=HockeyAllsvenskan, Hockeyallsvenskan, Swedish Hockey Allsvenskan, Allsvenskan | minutes=150
