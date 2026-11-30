@@ -143,3 +143,8 @@ NISA | regions=US | words=NISA, National Independent Soccer Association | minute
 # ---- Requested on Discord (2026-11-30): Swedish ice hockey (SHL shown by default outside the US/UK/IE/CA/AU; second tier only for people who follow it)
 4419 | regions=OTHER | words=Swedish Hockey League, SHL, Hockeyserien | minutes=150
 5162 | words=HockeyAllsvenskan, Hockeyallsvenskan, Swedish Hockey Allsvenskan, Allsvenskan | minutes=150
+
+# ---- Requested on Discord (2026-11-30): Croatian, Bulgarian and Bosnian football (shown by default outside the US/UK/IE/CA/AU)
+4629 | regions=OTHER | words=Croatian First Football League, HNL, SuperSport HNL, Hrvatska nogometna liga, 1. HNL | minutes=115
+4626 | regions=OTHER | words=Bulgarian First League, Efbet Liga, Parva Liga, First Professional Football League | minutes=115
+4624 | regions=OTHER | words=Bosnian Premier Liga, Premijer Liga, Premier League of Bosnia and Herzegovina, BH Telecom Premier League | minutes=115
