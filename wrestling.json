@@ -138,28 +138,28 @@
     },
     {
      "pos": "",
+     "name": "Raheem Animashaun v Jake Jon Cleary",
+     "detail": "Welterweight, 6 rds"
+    },
+    {
+     "pos": "",
      "name": "Vladyslav Sirenko v Charles Martin",
      "detail": "Heavyweight, 10 rds"
     },
     {
      "pos": "",
-     "name": "Suray Mahmutovic v Delali Miledzi",
-     "detail": "Light Heavyweight, 8 rds"
+     "name": "Rayan Awaji v Aaron Ssewalu",
+     "detail": "Welterweight, 4 rds"
     },
     {
      "pos": "",
-     "name": "Jamar Talley v Sherif Musah",
+     "name": "Jamar Talley v John Franck Mendy",
      "detail": "Cruiserweight, 8 rds"
     },
     {
      "pos": "",
-     "name": "Alex MacMillan v Mohamed Amine Abdallah",
-     "detail": "Welterweight, 6 rds"
-    },
-    {
-     "pos": "",
-     "name": "Raheem Animashaun v Cristian Ledesma",
-     "detail": "Welterweight, 6 rds"
+     "name": "Nayif Almowalad v Bharany Velmurugan",
+     "detail": "Welterweight, 4 rds"
     }
    ],
    "league": "boxing"
@@ -407,5 +407,5 @@
    "about": null
   }
  ],
- "generated": "2026-11-30T13:26:35Z"
+ "generated": "2026-11-30T22:47:45Z"
 }
