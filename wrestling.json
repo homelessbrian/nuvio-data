@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-11-29",
-  "to": "2026-12-14"
+  "from": "2026-12-01",
+  "to": "2026-12-16"
  },
  "leagues": [
   {
@@ -46,40 +46,29 @@
    "key": "boxing",
    "id": "4445",
    "name": "Boxing",
-   "badge": "https://r2.thesportsdb.com/images/media/league/badge/j14hx41784791003.png",
+   "badge": "https://r2.thesportsdb.com/images/media/league/badge/kh0zb31796140861.png",
    "brands": []
   }
  ],
  "events": [
   {
-   "id": "2619165",
-   "league": "boxing",
-   "name": "U-Next Boxing 7",
-   "start": "2026-11-29T08:00:00Z",
+   "id": "2624422",
+   "league": "wwe",
+   "name": "RAW #1749",
+   "start": "2026-12-01T01:00:00Z",
    "hasTime": true,
-   "venue": null,
+   "venue": "Simmons Bank Arena",
    "city": null,
-   "country": "Japan",
+   "country": "United States",
    "about": null
   },
   {
    "id": "2632488",
    "league": "wwe",
    "name": "NXT #866",
-   "start": "2026-12-01T00:00:00Z",
+   "start": "2026-12-02T01:00:00Z",
    "hasTime": true,
    "venue": "WWE Performance Center",
-   "city": null,
-   "country": "United States",
-   "about": null
-  },
-  {
-   "id": "2624422",
-   "league": "wwe",
-   "name": "RAW #1749",
-   "start": "2026-12-01T00:00:00Z",
-   "hasTime": true,
-   "venue": "Simmons Bank Arena",
    "city": null,
    "country": "United States",
    "about": null
@@ -165,17 +154,6 @@
    "league": "boxing"
   },
   {
-   "id": "2624423",
-   "league": "wwe",
-   "name": "SmackDown #1424",
-   "start": "2026-12-04T00:00:00Z",
-   "hasTime": true,
-   "venue": "Van Andel Arena",
-   "city": null,
-   "country": "United States",
-   "about": null
-  },
-  {
    "id": "2632490",
    "league": "aew",
    "name": "Collision #173",
@@ -195,6 +173,17 @@
    "venue": "University of Wolverhampton at The Halls",
    "city": null,
    "country": "United Kingdom",
+   "about": null
+  },
+  {
+   "id": "2624423",
+   "league": "wwe",
+   "name": "SmackDown #1424",
+   "start": "2026-12-05T01:00:00Z",
+   "hasTime": true,
+   "venue": "Van Andel Arena",
+   "city": null,
+   "country": "United States",
    "about": null
   },
   {
@@ -396,6 +385,17 @@
    "about": null
   },
   {
+   "id": "2599798",
+   "league": "wwe",
+   "name": "SmackDown #1430",
+   "start": "2027-01-15T00:00:00Z",
+   "hasTime": true,
+   "venue": "Forest National",
+   "city": null,
+   "country": "Belgium",
+   "about": null
+  },
+  {
    "id": "2619169",
    "league": "boxing",
    "name": "Jacob Bank vs Janibek Alimkhanuly",
@@ -407,5 +407,5 @@
    "about": null
   }
  ],
- "generated": "2026-11-30T22:47:45Z"
+ "generated": "2026-12-02T07:03:05Z"
 }
