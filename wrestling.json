@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-02",
-  "to": "2026-12-17"
+  "from": "2026-12-03",
+  "to": "2026-12-18"
  },
  "leagues": [
   {
@@ -51,17 +51,6 @@
   }
  ],
  "events": [
-  {
-   "id": "2632488",
-   "league": "wwe",
-   "name": "NXT #866",
-   "start": "2026-12-02T01:00:00Z",
-   "hasTime": true,
-   "venue": "WWE Performance Center",
-   "city": null,
-   "country": "United States",
-   "about": null
-  },
   {
    "id": "2630444",
    "league": "tna",
@@ -122,33 +111,33 @@
     },
     {
      "pos": "",
-     "name": "Ryan Rozicki v Gaetan Ntambwe",
-     "detail": "Cruiserweight, 10 rds"
+     "name": "Gaetan Ntambwe def. Ryan Rozicki",
+     "detail": "UD (10)"
     },
     {
      "pos": "",
-     "name": "Raheem Animashaun v Jake Jon Cleary",
-     "detail": "Welterweight, 6 rds"
+     "name": "Raheem Animashaun def. Jake Jon Cleary",
+     "detail": "UD (6)"
     },
     {
      "pos": "",
-     "name": "Vladyslav Sirenko v Charles Martin",
-     "detail": "Heavyweight, 10 rds"
+     "name": "Vladyslav Sirenko def. Charles Martin",
+     "detail": "UD (10)"
     },
     {
      "pos": "",
-     "name": "Rayan Awaji v Aaron Ssewalu",
-     "detail": "Welterweight, 4 rds"
+     "name": "Rayan Awaji def. Aaron Ssewalu",
+     "detail": "TKO R3 1:07"
     },
     {
      "pos": "",
-     "name": "Jamar Talley v John Franck Mendy",
-     "detail": "Cruiserweight, 8 rds"
+     "name": "Jamar Talley def. John Franck Mendy",
+     "detail": "TKO R8 2:59"
     },
     {
      "pos": "",
-     "name": "Nayif Almowalad v Bharany Velmurugan",
-     "detail": "Welterweight, 4 rds"
+     "name": "Nayif Almowalad def. Bharany Velmurugan",
+     "detail": "KO R1 1:36"
     }
    ],
    "league": "boxing"
@@ -165,17 +154,6 @@
    "about": null
   },
   {
-   "id": "2619166",
-   "league": "boxing",
-   "name": "Conah Walker vs Alexis Rocha",
-   "start": "2026-12-05T00:00:00Z",
-   "hasTime": true,
-   "venue": "University of Wolverhampton at The Halls",
-   "city": null,
-   "country": "United Kingdom",
-   "about": null
-  },
-  {
    "id": "2624423",
    "league": "wwe",
    "name": "SmackDown #1424",
@@ -184,6 +162,17 @@
    "venue": "Van Andel Arena",
    "city": null,
    "country": "United States",
+   "about": null
+  },
+  {
+   "id": "2619166",
+   "league": "boxing",
+   "name": "Conah Walker vs Alexis Rocha",
+   "start": "2026-12-05T17:00:00Z",
+   "hasTime": true,
+   "venue": null,
+   "city": null,
+   "country": "United Kingdom",
    "about": null
   },
   {
@@ -196,6 +185,17 @@
    "city": null,
    "country": "United States",
    "about": null
+  },
+  {
+   "id": "zuffa:2026-12-10:the-show-before-the-show",
+   "name": "Zuffa Boxing: Tshikeva vs Huni",
+   "start": "2026-12-10T00:00:00Z",
+   "hasTime": false,
+   "zuffa": true,
+   "venue": "Vale Sports Arena",
+   "city": "Cardiff",
+   "country": "Wales",
+   "league": "boxing"
   },
   {
    "id": "2620179",
@@ -396,6 +396,17 @@
    "about": null
   },
   {
+   "id": "2599799",
+   "league": "wwe",
+   "name": "RAW #1756",
+   "start": "2027-01-18T00:00:00Z",
+   "hasTime": true,
+   "venue": "OVO Hydro",
+   "city": null,
+   "country": "United Kingdom",
+   "about": null
+  },
+  {
    "id": "2619169",
    "league": "boxing",
    "name": "Jacob Bank vs Janibek Alimkhanuly",
@@ -407,5 +418,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-03T11:44:57Z"
+ "generated": "2026-12-04T18:07:44Z"
 }
