@@ -148,3 +148,6 @@ NISA | regions=US | words=NISA, National Independent Soccer Association | minute
 4629 | regions=OTHER | words=Croatian First Football League, HNL, SuperSport HNL, Hrvatska nogometna liga, 1. HNL | minutes=115
 4626 | regions=OTHER | words=Bulgarian First League, Efbet Liga, Parva Liga, First Professional Football League | minutes=115
 4624 | regions=OTHER | words=Bosnian Premier Liga, Premijer Liga, Premier League of Bosnia and Herzegovina, BH Telecom Premier League | minutes=115
+
+# ---- Requested on Discord (2026-12-03): Greek Football Cup (shown by default outside the US/UK/IE/CA/AU)
+5830 | regions=OTHER | words=Greek Football Cup, Greek Cup | minutes=115
