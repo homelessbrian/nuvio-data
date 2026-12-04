@@ -151,3 +151,17 @@ NISA | regions=US | words=NISA, National Independent Soccer Association | minute
 
 # ---- Requested on Discord (2026-12-03): Greek Football Cup (shown by default outside the US/UK/IE/CA/AU)
 5830 | regions=OTHER | words=Greek Football Cup, Greek Cup | minutes=115
+
+# ---- Requested on Discord (2026-12-03): CONCACAF W Champions Cup (TheSportsDB 5640; followers only)
+5640 | words=CONCACAF W Champions Cup, W Champions Cup | minutes=115
+
+# ---- Requested on Discord (2026-12-03): IIHF men's World Championships, top division and every lower division (followers only)
+# TheSportsDB carries no World Juniors, Women's Worlds or U18s, so those aren't here.
+4976 | words=IIHF World Championship, Ice Hockey World Championship, Mens Ice Hockey World Championships | minutes=150
+5467 | words=IIHF World Championship Division IA, Ice Hockey World Championships Division IA | minutes=150
+5468 | words=IIHF World Championship Division IB, Ice Hockey World Championships Division IB | minutes=150
+5469 | words=IIHF World Championship Division IIA, Ice Hockey World Championships Division IIA | minutes=150
+5470 | words=IIHF World Championship Division IIB, Ice Hockey World Championships Division IIB | minutes=150
+5471 | words=IIHF World Championship Division IIIA, Ice Hockey World Championships Division IIIA | minutes=150
+5472 | words=IIHF World Championship Division IIIB, Ice Hockey World Championships Division IIIB | minutes=150
+5473 | words=IIHF World Championship Division IV, Ice Hockey World Championships Division IV | minutes=150
