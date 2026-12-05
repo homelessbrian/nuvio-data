@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-03",
-  "to": "2026-12-18"
+  "from": "2026-12-04",
+  "to": "2026-12-19"
  },
  "leagues": [
   {
@@ -52,39 +52,6 @@
  ],
  "events": [
   {
-   "id": "2630444",
-   "league": "tna",
-   "name": "TNA iMPACT #1167",
-   "start": "2026-12-03T00:00:00Z",
-   "hasTime": true,
-   "venue": "WinSport Event Centre",
-   "city": null,
-   "country": "Canada",
-   "about": null
-  },
-  {
-   "id": "2635627",
-   "league": "tna",
-   "name": "TNA iMPACT #1168",
-   "start": "2026-12-03T00:00:00Z",
-   "hasTime": true,
-   "venue": "WinSport Event Centre",
-   "city": null,
-   "country": "Canada",
-   "about": null
-  },
-  {
-   "id": "2620178",
-   "league": "aew",
-   "name": "Dynamite #374",
-   "start": "2026-12-03T01:00:00Z",
-   "hasTime": true,
-   "venue": "Sames Auto Arena",
-   "city": null,
-   "country": "United States",
-   "about": null
-  },
-  {
    "id": "zuffa:2026-12-04:zuffa-boxing-14",
    "name": "Zuffa Boxing 14: McKenna vs Aleksejevs",
    "start": "2026-12-04T00:00:00Z",
@@ -96,18 +63,18 @@
    "results": [
     {
      "pos": "",
-     "name": "Aaron McKenna v Jevgenijs Aleksejevs",
-     "detail": "Middleweight, 12 rds"
+     "name": "Aaron McKenna def. Jevgenijs Aleksejevs",
+     "detail": "UD (12)"
     },
     {
      "pos": "",
-     "name": "Jack Massey v Andrew Tabiti",
-     "detail": "Cruiserweight, 10 rds"
+     "name": "Andrew Tabiti def. Jack Massey",
+     "detail": "UD (10)"
     },
     {
      "pos": "",
-     "name": "Zak Chelli v Jesse Hart",
-     "detail": "Light Heavyweight, 10 rds"
+     "name": "Zak Chelli def. Jesse Hart",
+     "detail": "SD (10)"
     },
     {
      "pos": "",
@@ -173,6 +140,17 @@
    "venue": null,
    "city": null,
    "country": "United Kingdom",
+   "about": null
+  },
+  {
+   "id": "2646171",
+   "league": "boxing",
+   "name": "David Benavidez vs Michał Cieślak",
+   "start": "2026-12-05T21:00:00Z",
+   "hasTime": true,
+   "venue": "Desert Diamond Arena",
+   "city": null,
+   "country": "United States",
    "about": null
   },
   {
@@ -418,5 +396,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-04T18:07:44Z"
+ "generated": "2026-12-05T18:14:57Z"
 }
