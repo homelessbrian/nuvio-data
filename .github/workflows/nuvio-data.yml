@@ -3,7 +3,8 @@ name: Nuvio data
 # One workflow for the nuvio-data repo:
 #  - Upload nuvio-data.zip to the repo: it's unpacked (scripts, README), the zip is deleted,
 #    and everything is updated straight away.
-#  - Every day (and when you press Run workflow): the full update. Every league in leagues.txt
+#  - Every day at 9:15 UTC (started by the livetv-cloud Worker, the quietest time for live games;
+#    GitHub's own daily timer ran it hours late) and when you press Run workflow: the full update. Every league in leagues.txt
 #    (fixtures, results, events, teams, tables) from TheSportsDB, into the sportsdb folder.
 #    To add a sport or league, add a line to leagues.txt: nothing else needs changing.
 #  - Every 5 minutes: scores for games that are on, and the details (goals, stats, line-ups) of
@@ -17,7 +18,6 @@ on:
     paths:
       - "nuvio-data.zip"
   schedule:
-    - cron: "17 9 * * *"           # full update: 9:17 UTC every day
     - cron: "*/5 * * * *"          # scores: every 5 minutes (a run with no games on does almost nothing)
   workflow_dispatch:
     inputs:
@@ -39,8 +39,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
-      # Scheduled runs other than the daily one only update scores.
-      MODE: ${{ (inputs.mode == 'scores' || (github.event_name == 'schedule' && github.event.schedule != '17 9 * * *')) && 'scores' || 'full' }}
+      # Scheduled runs only update scores (the daily full update is started by the Worker).
+      MODE: ${{ (inputs.mode == 'scores' || github.event_name == 'schedule') && 'scores' || 'full' }}
     steps:
       - uses: actions/checkout@v4
 
