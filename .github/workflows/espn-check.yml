@@ -26,10 +26,9 @@ jobs:
           repository: homelessbrian/NuvioPlusIPTV
           ref: dev
           path: app-src
+          # All the app's Kotlin code: scripts/kt_files.py picks the files the check needs.
           sparse-checkout: |
-            app/src/main/java/com/nuvio/tv/livetv/sports
-            app/src/main/java/com/nuvio/tv/livetv/model
-            app/src/main/java/com/nuvio/tv/livetv/data/CatchupUrlBuilder.kt
+            app/src/main/java
           sparse-checkout-cone-mode: false
 
       - uses: actions/setup-java@v4
@@ -46,13 +45,16 @@ jobs:
 
       - name: Build the check
         run: |
-          L=app-src/app/src/main/java/com/nuvio/tv/livetv
-          kotlinc/bin/kotlinc -nowarn -cp json.jar:coroutines.jar \
-            check/stubs/*.kt \
+          # The app files the check uses, and the plain-Kotlin files they need in turn, found from
+          # the code itself (new helper files are picked up without changing this list).
+          APP=app-src/app/src/main/java/com/nuvio/tv
+          L=$APP/livetv
+          FILES=$(python3 scripts/kt_files.py $APP check/stubs -- check/Check.kt \
             $L/model/LiveTvModels.kt $L/data/CatchupUrlBuilder.kt \
             $L/sports/SportsModels.kt $L/sports/SportsCatalog.kt $L/sports/SportsMatcher.kt \
-            $L/sports/SportsFeeds.kt $L/sports/SportsFeedCache.kt $L/sports/SportsEventCodec.kt $L/sports/SportsRows.kt $L/sports/SportsExtras.kt $L/sports/SportsStandings.kt \
-            check/Check.kt -d out
+            $L/sports/SportsFeeds.kt $L/sports/SportsFeedCache.kt $L/sports/SportsEventCodec.kt \
+            $L/sports/SportsRows.kt $L/sports/SportsExtras.kt $L/sports/SportsStandings.kt)
+          kotlinc/bin/kotlinc -nowarn -cp json.jar:coroutines.jar check/stubs/*.kt $FILES -d out
 
       - name: Run it
         run: |

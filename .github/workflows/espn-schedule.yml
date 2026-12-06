@@ -82,9 +82,9 @@ jobs:
           repository: homelessbrian/NuvioPlusIPTV
           ref: dev
           path: app-src
+          # All the app's Kotlin code: scripts/kt_files.py picks the files the maker needs.
           sparse-checkout: |
-            app/src/main/java/com/nuvio/tv/livetv/sports
-            app/src/main/java/com/nuvio/tv/livetv/model
+            app/src/main/java
           sparse-checkout-cone-mode: false
 
       - uses: actions/setup-java@v4
@@ -103,28 +103,38 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: maker
-          key: compact-maker-${{ hashFiles('app-src/app/src/main/java/com/nuvio/tv/livetv/sports/SportsModels.kt', 'app-src/app/src/main/java/com/nuvio/tv/livetv/sports/SportsCatalog.kt', 'app-src/app/src/main/java/com/nuvio/tv/livetv/sports/SportsFeeds.kt', 'app-src/app/src/main/java/com/nuvio/tv/livetv/sports/SportsFeedCache.kt', 'app-src/app/src/main/java/com/nuvio/tv/livetv/sports/SportsEventCodec.kt', 'app-src/app/src/main/java/com/nuvio/tv/livetv/sports/SportsEventListings.kt', 'app-src/app/src/main/java/com/nuvio/tv/livetv/sports/SportsMatchIncidents.kt', 'app-src/app/src/main/java/com/nuvio/tv/livetv/sports/SportsGuideTitleExclusions.kt', 'app-src/app/src/main/java/com/nuvio/tv/livetv/model/LiveTvModels.kt', 'compact/**', 'check/stubs/**') }}
+          key: compact-maker-${{ hashFiles('app-src/app/src/main/java/**/*.kt', 'compact/**', 'check/stubs/**', 'scripts/kt_files.py') }}
+          # No maker for this exact code yet: the last one that was built is used if the new one won't build.
+          restore-keys: compact-maker-
 
       - name: Build the score-file maker
         id: build
         if: steps.appsrc.outcome == 'success' && (steps.maker.outputs.cache-hit != 'true' || hashFiles('maker/out/**') == '')
         continue-on-error: true
         run: |
-          rm -rf maker
+          rm -rf maker-new kotlinc kotlin.zip
           curl -sSL -o kotlin.zip https://github.com/JetBrains/kotlin/releases/download/v2.0.21/kotlin-compiler-2.0.21.zip
           unzip -q kotlin.zip
-          mkdir -p maker
-          curl -sSL -o maker/json.jar https://repo1.maven.org/maven2/org/json/json/20240303/json-20240303.jar
-          curl -sSL -o maker/coroutines.jar https://repo1.maven.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.8.1/kotlinx-coroutines-core-jvm-1.8.1.jar
-          cp kotlinc/lib/kotlin-stdlib.jar maker/
-          L=app-src/app/src/main/java/com/nuvio/tv/livetv
-          kotlinc/bin/kotlinc -nowarn -cp maker/json.jar:maker/coroutines.jar \
-            check/stubs/*.kt compact/stubs/*.kt $L/model/LiveTvModels.kt \
-            $L/sports/SportsModels.kt $L/sports/SportsCatalog.kt $L/sports/SportsFeeds.kt $L/sports/SportsFeedCache.kt $L/sports/SportsEventCodec.kt \
-            $L/sports/SportsEventListings.kt $L/sports/SportsMatchIncidents.kt $L/sports/SportsGuideTitleExclusions.kt \
-            compact/Compact.kt -d maker/out
+          mkdir -p maker-new
+          curl -sSL -o maker-new/json.jar https://repo1.maven.org/maven2/org/json/json/20240303/json-20240303.jar
+          curl -sSL -o maker-new/coroutines.jar https://repo1.maven.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.8.1/kotlinx-coroutines-core-jvm-1.8.1.jar
+          cp kotlinc/lib/kotlin-stdlib.jar maker-new/
+          # The app files the maker uses, and the plain-Kotlin files they need in turn, found from
+          # the code itself (new helper files are picked up without changing this list).
+          APP=app-src/app/src/main/java/com/nuvio/tv
+          L=$APP/livetv
+          FILES=$(python3 scripts/kt_files.py $APP check/stubs compact/stubs -- compact/Compact.kt \
+            $L/model/LiveTvModels.kt $L/sports/SportsModels.kt $L/sports/SportsCatalog.kt \
+            $L/sports/SportsFeeds.kt $L/sports/SportsFeedCache.kt $L/sports/SportsEventCodec.kt)
+          kotlinc/bin/kotlinc -nowarn -cp maker-new/json.jar:maker-new/coroutines.jar \
+            check/stubs/*.kt compact/stubs/*.kt $FILES -d maker-new/out
           rm -rf kotlinc kotlin.zip
-          test -f maker/out/com/nuvio/tv/livetv/sports/CompactKt.class
+          test -f maker-new/out/com/nuvio/tv/livetv/sports/CompactKt.class
+          rm -rf maker && mv maker-new maker
+
+      - name: The new score-file maker didn't build (the last one that did is used)
+        if: steps.build.outcome == 'failure'
+        run: echo "::warning::The score-file maker didn't build against the app's current code; the last maker that built is used. Check the 'Build the score-file maker' step."
 
       - name: Keep the built score-file maker for the next runs
         if: steps.build.outcome == 'success'
