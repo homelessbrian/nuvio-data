@@ -14,6 +14,7 @@ class OkHttpClient {
     fun followSslRedirects(b: Boolean) = this
     fun retryOnConnectionFailure(b: Boolean) = this
     fun addInterceptor(i: Any) = this
+    fun socketFactory(f: Any) = this
     fun build() = OkHttpClient()
   }
 }
