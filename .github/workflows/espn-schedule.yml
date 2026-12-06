@@ -119,7 +119,7 @@ jobs:
           cp kotlinc/lib/kotlin-stdlib.jar maker/
           L=app-src/app/src/main/java/com/nuvio/tv/livetv
           kotlinc/bin/kotlinc -nowarn -cp maker/json.jar:maker/coroutines.jar \
-            check/stubs/*.kt $L/model/LiveTvModels.kt \
+            check/stubs/*.kt compact/stubs/*.kt $L/model/LiveTvModels.kt \
             $L/sports/SportsModels.kt $L/sports/SportsCatalog.kt $L/sports/SportsFeeds.kt $L/sports/SportsFeedCache.kt $L/sports/SportsEventCodec.kt \
             $L/sports/SportsEventListings.kt $L/sports/SportsMatchIncidents.kt $L/sports/SportsGuideTitleExclusions.kt \
             compact/Compact.kt -d maker/out
