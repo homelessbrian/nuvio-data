@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-04",
-  "to": "2026-12-19"
+  "from": "2026-12-05",
+  "to": "2026-12-20"
  },
  "leagues": [
   {
@@ -52,64 +52,6 @@
  ],
  "events": [
   {
-   "id": "zuffa:2026-12-04:zuffa-boxing-14",
-   "name": "Zuffa Boxing 14: McKenna vs Aleksejevs",
-   "start": "2026-12-04T00:00:00Z",
-   "hasTime": false,
-   "zuffa": true,
-   "venue": "The Venue",
-   "city": "Riyadh",
-   "country": "Saudi Arabia",
-   "results": [
-    {
-     "pos": "",
-     "name": "Aaron McKenna def. Jevgenijs Aleksejevs",
-     "detail": "UD (12)"
-    },
-    {
-     "pos": "",
-     "name": "Andrew Tabiti def. Jack Massey",
-     "detail": "UD (10)"
-    },
-    {
-     "pos": "",
-     "name": "Zak Chelli def. Jesse Hart",
-     "detail": "SD (10)"
-    },
-    {
-     "pos": "",
-     "name": "Gaetan Ntambwe def. Ryan Rozicki",
-     "detail": "UD (10)"
-    },
-    {
-     "pos": "",
-     "name": "Raheem Animashaun def. Jake Jon Cleary",
-     "detail": "UD (6)"
-    },
-    {
-     "pos": "",
-     "name": "Vladyslav Sirenko def. Charles Martin",
-     "detail": "UD (10)"
-    },
-    {
-     "pos": "",
-     "name": "Rayan Awaji def. Aaron Ssewalu",
-     "detail": "TKO R3 1:07"
-    },
-    {
-     "pos": "",
-     "name": "Jamar Talley def. John Franck Mendy",
-     "detail": "TKO R8 2:59"
-    },
-    {
-     "pos": "",
-     "name": "Nayif Almowalad def. Bharany Velmurugan",
-     "detail": "KO R1 1:36"
-    }
-   ],
-   "league": "boxing"
-  },
-  {
    "id": "2632490",
    "league": "aew",
    "name": "Collision #173",
@@ -151,6 +93,17 @@
    "venue": "Desert Diamond Arena",
    "city": null,
    "country": "United States",
+   "about": null
+  },
+  {
+   "id": "2646283",
+   "league": "boxing",
+   "name": "FMS 9 Popó Freitas vs Watson and Willou",
+   "start": "2026-12-05T21:00:00Z",
+   "hasTime": true,
+   "venue": null,
+   "city": null,
+   "country": "Brazil",
    "about": null
   },
   {
@@ -396,5 +349,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-05T18:14:57Z"
+ "generated": "2026-12-06T09:23:00Z"
 }
