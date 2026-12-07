@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-05",
-  "to": "2026-12-20"
+  "from": "2026-12-06",
+  "to": "2026-12-21"
  },
  "leagues": [
   {
@@ -51,61 +51,6 @@
   }
  ],
  "events": [
-  {
-   "id": "2632490",
-   "league": "aew",
-   "name": "Collision #173",
-   "start": "2026-12-05T00:00:00Z",
-   "hasTime": true,
-   "venue": "Boeing Center at Tech Port",
-   "city": null,
-   "country": "United States",
-   "about": null
-  },
-  {
-   "id": "2624423",
-   "league": "wwe",
-   "name": "SmackDown #1424",
-   "start": "2026-12-05T01:00:00Z",
-   "hasTime": true,
-   "venue": "Van Andel Arena",
-   "city": null,
-   "country": "United States",
-   "about": null
-  },
-  {
-   "id": "2619166",
-   "league": "boxing",
-   "name": "Conah Walker vs Alexis Rocha",
-   "start": "2026-12-05T17:00:00Z",
-   "hasTime": true,
-   "venue": null,
-   "city": null,
-   "country": "United Kingdom",
-   "about": null
-  },
-  {
-   "id": "2646171",
-   "league": "boxing",
-   "name": "David Benavidez vs Michał Cieślak",
-   "start": "2026-12-05T21:00:00Z",
-   "hasTime": true,
-   "venue": "Desert Diamond Arena",
-   "city": null,
-   "country": "United States",
-   "about": null
-  },
-  {
-   "id": "2646283",
-   "league": "boxing",
-   "name": "FMS 9 Popó Freitas vs Watson and Willou",
-   "start": "2026-12-05T21:00:00Z",
-   "hasTime": true,
-   "venue": null,
-   "city": null,
-   "country": "Brazil",
-   "about": null
-  },
   {
    "id": "2624424",
    "league": "wwe",
@@ -349,5 +294,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-06T09:23:00Z"
+ "generated": "2026-12-07T09:22:54Z"
 }
