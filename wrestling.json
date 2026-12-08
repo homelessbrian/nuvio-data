@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-06",
-  "to": "2026-12-21"
+  "from": "2026-12-07",
+  "to": "2026-12-22"
  },
  "leagues": [
   {
@@ -283,6 +283,17 @@
    "about": null
   },
   {
+   "id": "2599800",
+   "league": "wwe",
+   "name": "SmackDown #1431",
+   "start": "2027-01-22T00:00:00Z",
+   "hasTime": true,
+   "venue": "Co-op Live",
+   "city": null,
+   "country": "United Kingdom",
+   "about": null
+  },
+  {
    "id": "2619169",
    "league": "boxing",
    "name": "Jacob Bank vs Janibek Alimkhanuly",
@@ -294,5 +305,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-07T09:22:54Z"
+ "generated": "2026-12-08T09:23:07Z"
 }
