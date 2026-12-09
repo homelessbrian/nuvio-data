@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-07",
-  "to": "2026-12-22"
+  "from": "2026-12-08",
+  "to": "2026-12-23"
  },
  "leagues": [
   {
@@ -46,7 +46,7 @@
    "key": "boxing",
    "id": "4445",
    "name": "Boxing",
-   "badge": "https://r2.thesportsdb.com/images/media/league/badge/kh0zb31796140861.png",
+   "badge": "https://r2.thesportsdb.com/images/media/league/badge/n1cbms1796722370.png",
    "brands": []
   }
  ],
@@ -55,7 +55,7 @@
    "id": "2624424",
    "league": "wwe",
    "name": "RAW #1750",
-   "start": "2026-12-08T00:00:00Z",
+   "start": "2026-12-08T01:00:00Z",
    "hasTime": true,
    "venue": "Huntington Center",
    "city": null,
@@ -118,10 +118,21 @@
    "about": null
   },
   {
+   "id": "2599797",
+   "league": "wwe",
+   "name": "Wrestlepalooza",
+   "start": "2026-12-12T00:00:00Z",
+   "hasTime": true,
+   "venue": "RAC Arena",
+   "city": null,
+   "country": "Australia",
+   "about": null
+  },
+  {
    "id": "2619168",
    "league": "boxing",
    "name": "Dmitry Bivol vs Callum Smith",
-   "start": "2026-12-12T00:00:00Z",
+   "start": "2026-12-12T12:00:00Z",
    "hasTime": true,
    "venue": "UMMC Arena",
    "city": null,
@@ -132,20 +143,20 @@
    "id": "2619167",
    "league": "boxing",
    "name": "Monte Carlo Showdown VII",
-   "start": "2026-12-12T00:00:00Z",
+   "start": "2026-12-12T17:00:00Z",
    "hasTime": true,
-   "venue": "Salle des Etoliles",
+   "venue": null,
    "city": null,
    "country": "Monaco",
    "about": null
   },
   {
-   "id": "2599797",
-   "league": "wwe",
-   "name": "Wrestlepalooza",
-   "start": "2026-12-12T00:00:00Z",
+   "id": "2646697",
+   "league": "boxing",
+   "name": "Tim Tszyu vs Erislandy Lara",
+   "start": "2026-12-13T00:00:00Z",
    "hasTime": true,
-   "venue": "RAC Arena",
+   "venue": "Cbus Super Stadium",
    "city": null,
    "country": "Australia",
    "about": null
@@ -184,6 +195,28 @@
    "about": null
   },
   {
+   "id": "2646738",
+   "league": "boxing",
+   "name": "Devin Haney vs Liam Paro",
+   "start": "2026-12-19T00:00:00Z",
+   "hasTime": true,
+   "venue": "Chase Center",
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
+   "id": "2646739",
+   "league": "boxing",
+   "name": "Jarrell Miller vs Tony Yoka",
+   "start": "2026-12-20T00:00:00Z",
+   "hasTime": true,
+   "venue": "The Grand Arena",
+   "city": null,
+   "country": "Ghana",
+   "about": null
+  },
+  {
    "id": "2620183",
    "league": "aew",
    "name": "Worlds End",
@@ -217,6 +250,17 @@
    "about": null
   },
   {
+   "id": "2646698",
+   "league": "boxing",
+   "name": "Jake Paul vs Cédric Doumbé",
+   "start": "2026-12-24T13:00:00Z",
+   "hasTime": true,
+   "venue": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "about": null
+  },
+  {
    "id": "2624428",
    "league": "wwe",
    "name": "RAW #1753",
@@ -225,6 +269,17 @@
    "venue": "Benchmark International Arena",
    "city": null,
    "country": "United States",
+   "about": null
+  },
+  {
+   "id": "2646737",
+   "league": "boxing",
+   "name": "U-Next Boxing 8",
+   "start": "2026-12-31T05:00:00Z",
+   "hasTime": true,
+   "venue": null,
+   "city": null,
+   "country": "Japan",
    "about": null
   },
   {
@@ -305,5 +360,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-08T09:23:07Z"
+ "generated": "2026-12-09T09:22:51Z"
 }
