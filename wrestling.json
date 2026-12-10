@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-08",
-  "to": "2026-12-23"
+  "from": "2026-12-09",
+  "to": "2026-12-24"
  },
  "leagues": [
   {
@@ -52,12 +52,12 @@
  ],
  "events": [
   {
-   "id": "2624424",
+   "id": "2646975",
    "league": "wwe",
-   "name": "RAW #1750",
-   "start": "2026-12-08T01:00:00Z",
+   "name": "NXT #867",
+   "start": "2026-12-09T01:00:00Z",
    "hasTime": true,
-   "venue": "Huntington Center",
+   "venue": "WWE Performance Center",
    "city": null,
    "country": "United States",
    "about": null
@@ -74,17 +74,6 @@
    "league": "boxing"
   },
   {
-   "id": "2620179",
-   "league": "aew",
-   "name": "Collision #174 Winter is Coming",
-   "start": "2026-12-10T01:00:00Z",
-   "hasTime": true,
-   "venue": "Arena Monterrey",
-   "city": null,
-   "country": "Mexico",
-   "about": null
-  },
-  {
    "id": "2620181",
    "league": "aew",
    "name": "Dynamite #375 Winter is Coming",
@@ -96,10 +85,21 @@
    "about": null
   },
   {
+   "id": "2620179",
+   "league": "aew",
+   "name": "Collision #174 Winter is Coming",
+   "start": "2026-12-10T03:00:00Z",
+   "hasTime": true,
+   "venue": "Arena Monterrey",
+   "city": null,
+   "country": "Mexico",
+   "about": null
+  },
+  {
    "id": "2624425",
    "league": "wwe",
    "name": "SmackDown #1425",
-   "start": "2026-12-11T00:00:00Z",
+   "start": "2026-12-11T12:00:00Z",
    "hasTime": true,
    "venue": "RAC Arena",
    "city": null,
@@ -109,24 +109,14 @@
   {
    "id": "2610091",
    "league": "boxing",
-   "name": "Tyson Fury vs Anthony Joshua",
+   "name": "Zuffa Boxing: Fury vs Joshua",
    "start": "2026-12-11T20:00:00Z",
    "hasTime": true,
    "venue": "Principality Stadium",
-   "city": null,
+   "city": "Cardiff",
    "country": "United Kingdom",
-   "about": null
-  },
-  {
-   "id": "2599797",
-   "league": "wwe",
-   "name": "Wrestlepalooza",
-   "start": "2026-12-12T00:00:00Z",
-   "hasTime": true,
-   "venue": "RAC Arena",
-   "city": null,
-   "country": "Australia",
-   "about": null
+   "about": null,
+   "zuffa": true
   },
   {
    "id": "2619168",
@@ -137,6 +127,17 @@
    "venue": "UMMC Arena",
    "city": null,
    "country": "Russia",
+   "about": null
+  },
+  {
+   "id": "2599797",
+   "league": "wwe",
+   "name": "Wrestlepalooza",
+   "start": "2026-12-12T12:00:00Z",
+   "hasTime": true,
+   "venue": "RAC Arena",
+   "city": null,
+   "country": "Australia",
    "about": null
   },
   {
@@ -162,10 +163,21 @@
    "about": null
   },
   {
+   "id": "2646977",
+   "league": "wwe",
+   "name": "NXT TLC Tables Ladders and Chairs",
+   "start": "2026-12-13T00:00:00Z",
+   "hasTime": true,
+   "venue": "WWE Performance Center",
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
    "id": "2624426",
    "league": "wwe",
    "name": "RAW #1751",
-   "start": "2026-12-14T00:00:00Z",
+   "start": "2026-12-14T12:00:00Z",
    "hasTime": true,
    "venue": "RAC Arena",
    "city": null,
@@ -184,10 +196,21 @@
    "about": null
   },
   {
+   "id": "2646979",
+   "league": "wwe",
+   "name": "SmackDown #1426",
+   "start": "2026-12-18T00:00:00Z",
+   "hasTime": true,
+   "venue": "PeoplesBank Arena",
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
    "id": "2607373",
    "league": "boxing",
    "name": "Anthony Cacace vs Nick Ball",
-   "start": "2026-12-19T00:00:00Z",
+   "start": "2026-12-19T17:00:00Z",
    "hasTime": true,
    "venue": "SSE Arena Belfast",
    "city": null,
@@ -198,7 +221,7 @@
    "id": "2646738",
    "league": "boxing",
    "name": "Devin Haney vs Liam Paro",
-   "start": "2026-12-19T00:00:00Z",
+   "start": "2026-12-19T22:00:00Z",
    "hasTime": true,
    "venue": "Chase Center",
    "city": null,
@@ -223,6 +246,17 @@
    "start": "2026-12-20T01:00:00Z",
    "hasTime": true,
    "venue": "Target Center",
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
+   "id": "2646981",
+   "league": "wwe",
+   "name": "RAW #1753",
+   "start": "2026-12-21T00:00:00Z",
+   "hasTime": true,
+   "venue": "Capital One Arena",
    "city": null,
    "country": "United States",
    "about": null
@@ -258,6 +292,17 @@
    "venue": null,
    "city": null,
    "country": "United Arab Emirates",
+   "about": null
+  },
+  {
+   "id": "2646980",
+   "league": "wwe",
+   "name": "SmackDown #1427",
+   "start": "2026-12-25T00:00:00Z",
+   "hasTime": true,
+   "venue": "Capital One Arena",
+   "city": null,
+   "country": "United States",
    "about": null
   },
   {
@@ -316,6 +361,17 @@
    "about": null
   },
   {
+   "id": "2647012",
+   "league": "boxing",
+   "name": "Prime Video Boxing 17 Nasukawa vs Vargas",
+   "start": "2027-01-11T00:00:00Z",
+   "hasTime": true,
+   "venue": "Toyota Arena",
+   "city": null,
+   "country": "Japan",
+   "about": null
+  },
+  {
    "id": "2599798",
    "league": "wwe",
    "name": "SmackDown #1430",
@@ -358,7 +414,29 @@
    "city": null,
    "country": "Denmark",
    "about": null
+  },
+  {
+   "id": "2647013",
+   "league": "boxing",
+   "name": "Daniel Dubois vs Joseph Parker",
+   "start": "2027-01-30T00:00:00Z",
+   "hasTime": true,
+   "venue": "Co-op Live",
+   "city": null,
+   "country": "United Kingdom",
+   "about": null
+  },
+  {
+   "id": "2647014",
+   "league": "boxing",
+   "name": "Jaron Ennis vs Josh Kelly",
+   "start": "2027-02-27T00:00:00Z",
+   "hasTime": true,
+   "venue": "State Farm Arena",
+   "city": null,
+   "country": "United States",
+   "about": null
   }
  ],
- "generated": "2026-12-09T09:22:51Z"
+ "generated": "2026-12-10T09:22:36Z"
 }
