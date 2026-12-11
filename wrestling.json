@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-09",
-  "to": "2026-12-24"
+  "from": "2026-12-10",
+  "to": "2026-12-25"
  },
  "leagues": [
   {
@@ -51,17 +51,6 @@
   }
  ],
  "events": [
-  {
-   "id": "2646975",
-   "league": "wwe",
-   "name": "NXT #867",
-   "start": "2026-12-09T01:00:00Z",
-   "hasTime": true,
-   "venue": "WWE Performance Center",
-   "city": null,
-   "country": "United States",
-   "about": null
-  },
   {
    "id": "zuffa:2026-12-10:the-show-before-the-show",
    "name": "Zuffa Boxing: Tshikeva vs Huni",
@@ -191,6 +180,28 @@
    "start": "2026-12-15T00:00:00Z",
    "hasTime": true,
    "venue": "ESPN Wide World of Sports Complex",
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
+   "id": "2633943",
+   "league": "aew",
+   "name": "Collision #175",
+   "start": "2026-12-17T01:00:00Z",
+   "hasTime": true,
+   "venue": null,
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
+   "id": "2648592",
+   "league": "aew",
+   "name": "Dynamite #376",
+   "start": "2026-12-17T01:00:00Z",
+   "hasTime": true,
+   "venue": null,
    "city": null,
    "country": "United States",
    "about": null
@@ -416,6 +427,17 @@
    "about": null
   },
   {
+   "id": "2599801",
+   "league": "wwe",
+   "name": "RAW #1757",
+   "start": "2027-01-25T00:00:00Z",
+   "hasTime": true,
+   "venue": "3Arena",
+   "city": null,
+   "country": "Ireland",
+   "about": null
+  },
+  {
    "id": "2647013",
    "league": "boxing",
    "name": "Daniel Dubois vs Joseph Parker",
@@ -438,5 +460,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-10T09:22:36Z"
+ "generated": "2026-12-11T09:23:28Z"
 }
