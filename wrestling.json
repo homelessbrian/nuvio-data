@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-10",
-  "to": "2026-12-25"
+  "from": "2026-12-11",
+  "to": "2026-12-26"
  },
  "leagues": [
   {
@@ -52,43 +52,10 @@
  ],
  "events": [
   {
-   "id": "zuffa:2026-12-10:the-show-before-the-show",
-   "name": "Zuffa Boxing: Tshikeva vs Huni",
-   "start": "2026-12-10T00:00:00Z",
-   "hasTime": false,
-   "zuffa": true,
-   "venue": "Vale Sports Arena",
-   "city": "Cardiff",
-   "country": "Wales",
-   "league": "boxing"
-  },
-  {
-   "id": "2620181",
-   "league": "aew",
-   "name": "Dynamite #375 Winter is Coming",
-   "start": "2026-12-10T01:00:00Z",
-   "hasTime": true,
-   "venue": "Arena Monterrey",
-   "city": null,
-   "country": "Mexico",
-   "about": null
-  },
-  {
-   "id": "2620179",
-   "league": "aew",
-   "name": "Collision #174 Winter is Coming",
-   "start": "2026-12-10T03:00:00Z",
-   "hasTime": true,
-   "venue": "Arena Monterrey",
-   "city": null,
-   "country": "Mexico",
-   "about": null
-  },
-  {
    "id": "2624425",
    "league": "wwe",
    "name": "SmackDown #1425",
-   "start": "2026-12-11T12:00:00Z",
+   "start": "2026-12-11T11:00:00Z",
    "hasTime": true,
    "venue": "RAC Arena",
    "city": null,
@@ -98,14 +65,13 @@
   {
    "id": "2610091",
    "league": "boxing",
-   "name": "Zuffa Boxing: Fury vs Joshua",
+   "name": "Tyson Fury vs Anthony Joshua",
    "start": "2026-12-11T20:00:00Z",
    "hasTime": true,
    "venue": "Principality Stadium",
-   "city": "Cardiff",
+   "city": null,
    "country": "United Kingdom",
-   "about": null,
-   "zuffa": true
+   "about": null
   },
   {
    "id": "2619168",
@@ -160,6 +126,17 @@
    "venue": "WWE Performance Center",
    "city": null,
    "country": "United States",
+   "about": null
+  },
+  {
+   "id": "2620179",
+   "league": "aew",
+   "name": "Collision #174 Winter is Coming",
+   "start": "2026-12-13T03:00:00Z",
+   "hasTime": true,
+   "venue": "Arena Monterrey",
+   "city": null,
+   "country": "Mexico",
    "about": null
   },
   {
@@ -460,5 +437,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-11T09:23:28Z"
+ "generated": "2026-12-12T09:22:50Z"
 }
