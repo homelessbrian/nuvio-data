@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-11",
-  "to": "2026-12-26"
+  "from": "2026-12-12",
+  "to": "2026-12-27"
  },
  "leagues": [
   {
@@ -51,28 +51,6 @@
   }
  ],
  "events": [
-  {
-   "id": "2624425",
-   "league": "wwe",
-   "name": "SmackDown #1425",
-   "start": "2026-12-11T11:00:00Z",
-   "hasTime": true,
-   "venue": "RAC Arena",
-   "city": null,
-   "country": "Australia",
-   "about": null
-  },
-  {
-   "id": "2610091",
-   "league": "boxing",
-   "name": "Tyson Fury vs Anthony Joshua",
-   "start": "2026-12-11T20:00:00Z",
-   "hasTime": true,
-   "venue": "Principality Stadium",
-   "city": null,
-   "country": "United Kingdom",
-   "about": null
-  },
   {
    "id": "2619168",
    "league": "boxing",
@@ -437,5 +415,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-12T09:22:50Z"
+ "generated": "2026-12-13T09:29:05Z"
 }
