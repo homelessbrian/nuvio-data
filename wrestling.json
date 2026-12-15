@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-13",
-  "to": "2026-12-28"
+  "from": "2026-12-14",
+  "to": "2026-12-29"
  },
  "leagues": [
   {
@@ -52,39 +52,6 @@
  ],
  "events": [
   {
-   "id": "2646977",
-   "league": "wwe",
-   "name": "NXT TLC Tables Ladders and Chairs",
-   "start": "2026-12-13T00:00:00Z",
-   "hasTime": true,
-   "venue": "WWE Performance Center",
-   "city": null,
-   "country": "United States",
-   "about": null
-  },
-  {
-   "id": "2620179",
-   "league": "aew",
-   "name": "Collision #174 Winter is Coming",
-   "start": "2026-12-13T03:00:00Z",
-   "hasTime": true,
-   "venue": "Arena Monterrey",
-   "city": null,
-   "country": "Mexico",
-   "about": null
-  },
-  {
-   "id": "2646697",
-   "league": "boxing",
-   "name": "Tim Tszyu vs Erislandy Lara",
-   "start": "2026-12-13T03:00:00Z",
-   "hasTime": true,
-   "venue": "Cbus Super Stadium",
-   "city": null,
-   "country": "Australia",
-   "about": null
-  },
-  {
    "id": "2624426",
    "league": "wwe",
    "name": "RAW #1751",
@@ -99,7 +66,7 @@
    "id": "2626996",
    "league": "wwe",
    "name": "Worlds Collide Doomsday",
-   "start": "2026-12-16T00:00:00Z",
+   "start": "2026-12-17T00:00:00Z",
    "hasTime": true,
    "venue": "ESPN Wide World of Sports Complex",
    "city": null,
@@ -382,5 +349,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-14T09:22:40Z"
+ "generated": "2026-12-15T09:22:59Z"
 }
