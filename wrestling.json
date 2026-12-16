@@ -52,6 +52,17 @@
  ],
  "events": [
   {
+   "id": "2649987",
+   "league": "wwe",
+   "name": "RAW #1752 John Cena Classic",
+   "start": "2026-12-15T01:00:00Z",
+   "hasTime": true,
+   "venue": "ESPN Wide World of Sports Complex",
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
    "id": "2626996",
    "league": "wwe",
    "name": "Worlds Collide Doomsday",
@@ -336,7 +347,18 @@
    "city": null,
    "country": "United States",
    "about": null
+  },
+  {
+   "id": "2649990",
+   "league": "boxing",
+   "name": "Naoya Inoue vs Bruce Carrington",
+   "start": "2027-03-09T00:00:00Z",
+   "hasTime": true,
+   "venue": "Tokyo Dome",
+   "city": null,
+   "country": "Japan",
+   "about": null
   }
  ],
- "generated": "2026-12-16T01:45:56Z"
+ "generated": "2026-12-16T09:22:40Z"
 }
