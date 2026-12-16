@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-14",
-  "to": "2026-12-29"
+  "from": "2026-12-15",
+  "to": "2026-12-30"
  },
  "leagues": [
   {
@@ -52,17 +52,6 @@
  ],
  "events": [
   {
-   "id": "2624426",
-   "league": "wwe",
-   "name": "RAW #1751",
-   "start": "2026-12-14T12:00:00Z",
-   "hasTime": true,
-   "venue": "RAC Arena",
-   "city": null,
-   "country": "Australia",
-   "about": null
-  },
-  {
    "id": "2626996",
    "league": "wwe",
    "name": "Worlds Collide Doomsday",
@@ -74,9 +63,9 @@
    "about": null
   },
   {
-   "id": "2633943",
+   "id": "2648592",
    "league": "aew",
-   "name": "Collision #175",
+   "name": "Dynamite #376",
    "start": "2026-12-17T01:00:00Z",
    "hasTime": true,
    "venue": null,
@@ -85,10 +74,10 @@
    "about": null
   },
   {
-   "id": "2648592",
+   "id": "2633943",
    "league": "aew",
-   "name": "Dynamite #376",
-   "start": "2026-12-17T01:00:00Z",
+   "name": "Collision #175",
+   "start": "2026-12-17T03:00:00Z",
    "hasTime": true,
    "venue": null,
    "city": null,
@@ -349,5 +338,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-15T09:22:59Z"
+ "generated": "2026-12-16T01:45:56Z"
 }
