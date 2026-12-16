@@ -123,6 +123,7 @@ NISA | regions=US | words=NISA, National Independent Soccer Association | minute
 4631 | regions=OTHER | words=Czech First League, Chance Liga, Fortuna Liga, Gambrinus Liga | minutes=115
 4672 | regions=OTHER | words=Slovak First Football League, Nike Liga, Niké Liga, Fortuna liga | minutes=115
 4954 | words=Czech National Football League, Chance Narodni Liga, Chance národní liga, FNL | minutes=115
+4639 | regions=OTHER | words=3. Liga, 3 Liga, Dritte Liga | minutes=115
 5314 | words=Slovakian 2 Liga, 2. Liga, MONACObet Liga, Slovak Second League | minutes=115
 
 # ---- Requested on Discord (2026-11-28): Cyprus football (top league shown by default outside the US/UK/IE/CA/AU)
