@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-15",
-  "to": "2026-12-30"
+  "from": "2026-12-16",
+  "to": "2026-12-31"
  },
  "leagues": [
   {
@@ -52,12 +52,12 @@
  ],
  "events": [
   {
-   "id": "2649987",
+   "id": "2650033",
    "league": "wwe",
-   "name": "RAW #1752 John Cena Classic",
-   "start": "2026-12-15T01:00:00Z",
+   "name": "NXT #868",
+   "start": "2026-12-16T01:00:00Z",
    "hasTime": true,
-   "venue": "ESPN Wide World of Sports Complex",
+   "venue": "WWE Performance Center",
    "city": null,
    "country": "United States",
    "about": null
@@ -76,7 +76,7 @@
   {
    "id": "2648592",
    "league": "aew",
-   "name": "Dynamite #376",
+   "name": "Dynamite #376 AEW Honors Jim Ross",
    "start": "2026-12-17T01:00:00Z",
    "hasTime": true,
    "venue": null,
@@ -99,7 +99,7 @@
    "id": "2646979",
    "league": "wwe",
    "name": "SmackDown #1426",
-   "start": "2026-12-18T00:00:00Z",
+   "start": "2026-12-19T01:00:00Z",
    "hasTime": true,
    "venue": "PeoplesBank Arena",
    "city": null,
@@ -360,5 +360,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-16T09:22:40Z"
+ "generated": "2026-12-17T09:22:37Z"
 }
