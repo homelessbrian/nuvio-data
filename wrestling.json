@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-16",
-  "to": "2026-12-31"
+  "from": "2026-12-17",
+  "to": "2027-01-01"
  },
  "leagues": [
   {
@@ -51,17 +51,6 @@
   }
  ],
  "events": [
-  {
-   "id": "2650033",
-   "league": "wwe",
-   "name": "NXT #868",
-   "start": "2026-12-16T01:00:00Z",
-   "hasTime": true,
-   "venue": "WWE Performance Center",
-   "city": null,
-   "country": "United States",
-   "about": null
-  },
   {
    "id": "2626996",
    "league": "wwe",
@@ -162,6 +151,17 @@
    "about": null
   },
   {
+   "id": "2653273",
+   "league": "wwe",
+   "name": "NXT #869",
+   "start": "2026-12-22T00:00:00Z",
+   "hasTime": true,
+   "venue": "WWE Performance Center",
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
    "id": "2620184",
    "league": "aew",
    "name": "Collision #176 Holiday Bash",
@@ -214,6 +214,17 @@
    "venue": "Benchmark International Arena",
    "city": null,
    "country": "United States",
+   "about": null
+  },
+  {
+   "id": "2653274",
+   "league": "wwe",
+   "name": "NXT #870",
+   "start": "2026-12-29T00:00:00Z",
+   "hasTime": true,
+   "venue": "WWE Performance Center",
+   "city": null,
+   "country": "Falkland Islands",
    "about": null
   },
   {
@@ -360,5 +371,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-17T09:22:37Z"
+ "generated": "2026-12-18T09:23:12Z"
 }
