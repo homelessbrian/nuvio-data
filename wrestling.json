@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-19",
-  "to": "2027-01-03"
+  "from": "2026-12-20",
+  "to": "2027-01-04"
  },
  "leagues": [
   {
@@ -52,39 +52,6 @@
  ],
  "events": [
   {
-   "id": "2646979",
-   "league": "wwe",
-   "name": "SmackDown #1426",
-   "start": "2026-12-19T01:00:00Z",
-   "hasTime": true,
-   "venue": "PeoplesBank Arena",
-   "city": null,
-   "country": "United States",
-   "about": null
-  },
-  {
-   "id": "2607373",
-   "league": "boxing",
-   "name": "Anthony Cacace vs Nick Ball",
-   "start": "2026-12-19T17:00:00Z",
-   "hasTime": true,
-   "venue": "SSE Arena Belfast",
-   "city": null,
-   "country": "Northern Ireland",
-   "about": null
-  },
-  {
-   "id": "2646738",
-   "league": "boxing",
-   "name": "Devin Haney vs Liam Paro",
-   "start": "2026-12-19T22:00:00Z",
-   "hasTime": true,
-   "venue": "Chase Center",
-   "city": null,
-   "country": "United States",
-   "about": null
-  },
-  {
    "id": "2620183",
    "league": "aew",
    "name": "Worlds End",
@@ -107,23 +74,23 @@
    "about": null
   },
   {
-   "id": "2646981",
-   "league": "wwe",
-   "name": "RAW #1753",
-   "start": "2026-12-21T00:00:00Z",
-   "hasTime": true,
-   "venue": "Capital One Arena",
-   "city": null,
-   "country": "United States",
-   "about": null
-  },
-  {
    "id": "2653273",
    "league": "wwe",
    "name": "NXT #869",
    "start": "2026-12-22T00:00:00Z",
    "hasTime": true,
    "venue": "WWE Performance Center",
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
+   "id": "2646981",
+   "league": "wwe",
+   "name": "RAW #1753",
+   "start": "2026-12-22T01:00:00Z",
+   "hasTime": true,
+   "venue": "Capital One Arena",
    "city": null,
    "country": "United States",
    "about": null
@@ -329,14 +296,15 @@
   {
    "id": "2649990",
    "league": "boxing",
-   "name": "Naoya Inoue vs Bruce Carrington",
+   "name": "Zuffa Boxing: Inoue vs Carrington",
    "start": "2027-03-09T00:00:00Z",
    "hasTime": true,
    "venue": "Tokyo Dome",
-   "city": null,
+   "city": "Bunkyō",
    "country": "Japan",
-   "about": null
+   "about": null,
+   "zuffa": true
   }
  ],
- "generated": "2026-12-20T09:29:57Z"
+ "generated": "2026-12-21T09:23:08Z"
 }
