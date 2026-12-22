@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-20",
-  "to": "2027-01-04"
+  "from": "2026-12-21",
+  "to": "2027-01-05"
  },
  "leagues": [
   {
@@ -52,45 +52,23 @@
  ],
  "events": [
   {
-   "id": "2620183",
-   "league": "aew",
-   "name": "Worlds End",
-   "start": "2026-12-20T01:00:00Z",
-   "hasTime": true,
-   "venue": "Target Center",
-   "city": null,
-   "country": "United States",
-   "about": null
-  },
-  {
-   "id": "2646739",
-   "league": "boxing",
-   "name": "Jarrell Miller vs Tony Yoka",
-   "start": "2026-12-20T15:00:00Z",
-   "hasTime": true,
-   "venue": null,
-   "city": null,
-   "country": "Ghana",
-   "about": null
-  },
-  {
-   "id": "2653273",
-   "league": "wwe",
-   "name": "NXT #869",
-   "start": "2026-12-22T00:00:00Z",
-   "hasTime": true,
-   "venue": "WWE Performance Center",
-   "city": null,
-   "country": "United States",
-   "about": null
-  },
-  {
    "id": "2646981",
    "league": "wwe",
    "name": "RAW #1753",
    "start": "2026-12-22T01:00:00Z",
    "hasTime": true,
    "venue": "Capital One Arena",
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
+   "id": "2653273",
+   "league": "wwe",
+   "name": "NXT #869",
+   "start": "2026-12-23T01:00:00Z",
+   "hasTime": true,
+   "venue": "WWE Performance Center",
    "city": null,
    "country": "United States",
    "about": null
@@ -306,5 +284,5 @@
    "zuffa": true
   }
  ],
- "generated": "2026-12-21T09:23:08Z"
+ "generated": "2026-12-22T09:23:29Z"
 }
