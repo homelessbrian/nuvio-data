@@ -172,3 +172,18 @@ NISA | regions=US | words=NISA, National Independent Soccer Association | minute
 
 # ---- Requested on Discord: Norwegian EHL / EliteHockey Ligaen (TheSportsDB 4926, listed there as Norwegian Fjordkraft-ligaen; shown by default outside the US/UK/IE/CA/AU)
 4926 | regions=OTHER | words=EHL, EliteHockey Ligaen, Norwegian Fjordkraft-ligaen, Fjordkraftligaen | minutes=150
+
+# ---- Added 2026-12-22: European hockey top leagues + Champions Hockey League (shown by default outside the US/UK/IE/CA/AU)
+4920 | regions=OTHER | words=KHL, Kontinental Hockey League | minutes=150
+4925 | regions=OTHER | words=DEL, Deutsche Eishockey Liga, Penny DEL | minutes=150
+4931 | regions=OTHER | words=Liiga, Finnish Liiga, SM-liiga | minutes=150
+4934 | regions=OTHER | words=Swiss National League, National League hockey, NL hockey | minutes=150
+5277 | regions=OTHER | words=Champions Hockey League, CHL hockey | minutes=150
+
+# ---- Added 2026-12-22: Japanese and Korean baseball (followers only)
+4591 | words=NPB, Nippon Professional Baseball, Japan Series | minutes=180
+4830 | words=KBO, KBO League, Korean Series | minutes=180
+
+# ---- Added 2026-12-22: EuroCup and Spanish ACB basketball (shown by default outside the US/UK/IE/CA/AU)
+4547 | regions=OTHER | words=EuroCup, EuroCup Basketball, BKT EuroCup | minutes=135
+4408 | regions=OTHER | words=Liga ACB, ACB, Liga Endesa | minutes=135
