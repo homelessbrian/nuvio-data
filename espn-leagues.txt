@@ -105,6 +105,7 @@ soccer/concacaf.champions|soccer/concacaf.champions|
 soccer/concacaf.gold|soccer/concacaf.gold|
 soccer/concacaf.leagues.cup|soccer/concacaf.leagues.cup|
 soccer/concacaf.nations.league|soccer/concacaf.nations.league|
+soccer/concacaf.womens.championship|soccer/concacaf.womens.championship|
 soccer/conmebol.america|soccer/conmebol.america|
 soccer/conmebol.libertadores|soccer/conmebol.libertadores|
 soccer/conmebol.sudamericana|soccer/conmebol.sudamericana|
