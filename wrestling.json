@@ -55,7 +55,7 @@
    "id": "2646981",
    "league": "wwe",
    "name": "RAW #1753",
-   "start": "2026-12-22T01:00:00Z",
+   "start": "2026-12-22T00:00:00Z",
    "hasTime": true,
    "venue": "Capital One Arena",
    "city": null,
@@ -284,5 +284,5 @@
    "zuffa": true
   }
  ],
- "generated": "2026-12-22T09:23:29Z"
+ "generated": "2026-12-22T23:50:31Z"
 }
