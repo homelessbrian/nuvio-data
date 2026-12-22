@@ -169,3 +169,6 @@ NISA | regions=US | words=NISA, National Independent Soccer Association | minute
 
 # ---- Requested on Discord (2026-12-22): FIBA Basketball World Cup + Qualifiers (TheSportsDB 4549; one league covers both)
 4549 | regions=everywhere | words=FIBA, FIBA Basketball World Cup, FIBA World Cup Qualifiers | minutes=135
+
+# ---- Requested on Discord: Norwegian EHL / EliteHockey Ligaen (TheSportsDB 4926, listed there as Norwegian Fjordkraft-ligaen; shown by default outside the US/UK/IE/CA/AU)
+4926 | regions=OTHER | words=EHL, EliteHockey Ligaen, Norwegian Fjordkraft-ligaen, Fjordkraftligaen | minutes=150
