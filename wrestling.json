@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-21",
-  "to": "2027-01-05"
+  "from": "2026-12-22",
+  "to": "2027-01-06"
  },
  "leagues": [
   {
@@ -184,6 +184,28 @@
    "about": null
   },
   {
+   "id": "2656324",
+   "league": "aew",
+   "name": "Dynamite #379",
+   "start": "2027-01-07T01:00:00Z",
+   "hasTime": true,
+   "venue": "H-E-B Center At Cedar Park",
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
+   "id": "2656325",
+   "league": "aew",
+   "name": "Collision #178",
+   "start": "2027-01-10T01:00:00Z",
+   "hasTime": true,
+   "venue": "Esports Stadium Arlington",
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
    "id": "2647012",
    "league": "boxing",
    "name": "Prime Video Boxing 17 Nasukawa vs Vargas",
@@ -192,6 +214,17 @@
    "venue": "Toyota Arena",
    "city": null,
    "country": "Japan",
+   "about": null
+  },
+  {
+   "id": "2656326",
+   "league": "aew",
+   "name": "Dynamite #380",
+   "start": "2027-01-14T01:00:00Z",
+   "hasTime": true,
+   "venue": null,
+   "city": null,
+   "country": "United States",
    "about": null
   },
   {
@@ -206,6 +239,17 @@
    "about": null
   },
   {
+   "id": "2656328",
+   "league": "aew",
+   "name": "Collision #179",
+   "start": "2027-01-17T01:00:00Z",
+   "hasTime": true,
+   "venue": "Esports Stadium Arlington",
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
    "id": "2599799",
    "league": "wwe",
    "name": "RAW #1756",
@@ -214,6 +258,17 @@
    "venue": "OVO Hydro",
    "city": null,
    "country": "United Kingdom",
+   "about": null
+  },
+  {
+   "id": "2656327",
+   "league": "aew",
+   "name": "Dynamite #381",
+   "start": "2027-01-21T01:00:00Z",
+   "hasTime": true,
+   "venue": "UNO Lakefront Arena",
+   "city": null,
+   "country": "United States",
    "about": null
   },
   {
@@ -236,6 +291,17 @@
    "venue": "Horsens Kommune",
    "city": null,
    "country": "Denmark",
+   "about": null
+  },
+  {
+   "id": "2656329",
+   "league": "aew",
+   "name": "Collision #180",
+   "start": "2027-01-24T01:00:00Z",
+   "hasTime": true,
+   "venue": "Esports Stadium Arlington",
+   "city": null,
+   "country": "United States",
    "about": null
   },
   {
@@ -284,5 +350,5 @@
    "zuffa": true
   }
  ],
- "generated": "2026-12-22T23:50:31Z"
+ "generated": "2026-12-23T09:28:16Z"
 }
