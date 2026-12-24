@@ -1,7 +1,7 @@
 package com.nuvio.tv.livetv.ui
 
 /** A copy of the app's backupQuality (LiveTvViewModel.kt, an Android file): a channel name's quality tag. */
-internal fun backupQuality(name: String): String? {
+internal fun backupQuality(name: String, matchers: Any? = null): String? {
     val n = name.lowercase()
     fun has(re: String) = Regex(re).containsMatchIn(n)
     return when {

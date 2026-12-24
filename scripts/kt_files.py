@@ -8,14 +8,21 @@ Prints the starting files plus every plain Kotlin file of the app (no Android, C
 BuildConfig) that declares a name they use, and the files those use in turn. A name a stand-in
 already declares is never looked for in the app (the stand-in is used instead).
 
+Texts (R.string.…) need no stand-in: a file with every text the picked files name is made and
+printed with them.
+
 So when the app's Sports code moves a helper into a new file, the checks pick it up by themselves;
 only Android-side code (the guide database, the player, settings screens) still needs a stand-in.
 """
 import os
 import re
 import sys
+import tempfile
 
 ANDROID = re.compile(r"^import (android|androidx|dagger|javax\.inject|coil)\b|@Composable|@Inject|\bR\.string\b|\bBuildConfig\b", re.M)
+# Mostly plain Kotlin: the little Android they name has a stand-in in check/stubs.
+PLAIN_ENOUGH = {"SportsMatchIncidents.kt", "SportsStandings.kt"}
+RES = re.compile(r"\bR\.(string|plurals|drawable)\.(\w+)")
 DECL = re.compile(
     r"^(?:(?:internal|public|data|enum|sealed|abstract|open|inline|value|annotation|const|operator|infix|suspend|tailrec)\s+)*"
     r"(?:class|object|interface|typealias|fun|val|var)\s+(?:<[^>]*>\s*)?(?:[\w.<>?, ]+\.)?(\w+)",
@@ -59,6 +66,24 @@ def visible(src):
     return pkgs, names
 
 
+def resources(files):
+    """A made-up R class (com.nuvio.tv.R) with every resource [files] name."""
+    kinds = {}
+    for path in files:
+        for m in RES.finditer(text(path)):
+            kinds.setdefault(m.group(1), set()).add(m.group(2))
+    out = ["package com.nuvio.tv", "", "object R {"]
+    for kind in sorted(kinds):
+        out.append("    object %s {" % kind)
+        out += ["        const val %s = %d" % (n, i) for i, n in enumerate(sorted(kinds[kind]), 1)]
+        out.append("    }")
+    out.append("}")
+    path = os.path.join(tempfile.mkdtemp(prefix="kt-files-"), "AppResources.kt")
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("\n".join(out) + "\n")
+    return path
+
+
 def main(argv):
     if "--" not in argv:
         sys.exit(__doc__)
@@ -81,7 +106,7 @@ def main(argv):
             if not name.endswith(".kt"):
                 continue
             src = text(path)
-            if ANDROID.search(src):
+            if name not in PLAIN_ENOUGH and ANDROID.search(src):
                 continue
             pkg = package(src)
             for n in declared(src):
@@ -106,6 +131,7 @@ def main(argv):
                 seen.add(os.path.normpath(path))
                 chosen.append(os.path.normpath(path))
         i += 1
+    chosen.append(resources(chosen))
     print("\n".join(chosen))
 
 
