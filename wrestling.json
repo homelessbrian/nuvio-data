@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-23",
-  "to": "2027-01-07"
+  "from": "2026-12-24",
+  "to": "2027-01-08"
  },
  "leagues": [
   {
@@ -52,17 +52,6 @@
  ],
  "events": [
   {
-   "id": "2653273",
-   "league": "wwe",
-   "name": "NXT #869",
-   "start": "2026-12-23T01:00:00Z",
-   "hasTime": true,
-   "venue": "WWE Performance Center",
-   "city": null,
-   "country": "United States",
-   "about": null
-  },
-  {
    "id": "2620185",
    "league": "aew",
    "name": "Dynamite #377 Holiday Bash",
@@ -74,23 +63,12 @@
    "about": null
   },
   {
-   "id": "2620184",
-   "league": "aew",
-   "name": "Collision #176 Holiday Bash",
-   "start": "2026-12-24T03:00:00Z",
-   "hasTime": true,
-   "venue": "Wintrust Arena",
-   "city": null,
-   "country": "United States",
-   "about": null
-  },
-  {
    "id": "2646698",
    "league": "boxing",
    "name": "Jake Paul vs Cédric Doumbé",
-   "start": "2026-12-24T13:00:00Z",
+   "start": "2026-12-24T12:30:00Z",
    "hasTime": true,
-   "venue": null,
+   "venue": "Coca-Cola Arena",
    "city": null,
    "country": "United Arab Emirates",
    "about": null
@@ -99,9 +77,20 @@
    "id": "2646980",
    "league": "wwe",
    "name": "SmackDown #1427",
-   "start": "2026-12-25T00:00:00Z",
+   "start": "2026-12-26T01:00:00Z",
    "hasTime": true,
    "venue": "Capital One Arena",
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
+   "id": "2620184",
+   "league": "aew",
+   "name": "Collision #176 Holiday Bash",
+   "start": "2026-12-27T01:00:00Z",
+   "hasTime": true,
+   "venue": "Wintrust Arena",
    "city": null,
    "country": "United States",
    "about": null
@@ -349,6 +338,17 @@
    "about": null
   },
   {
+   "id": "2620190",
+   "league": "aew",
+   "name": "Dynasty",
+   "start": "2027-02-08T01:00:00Z",
+   "hasTime": true,
+   "venue": "M&S Bank Arena",
+   "city": null,
+   "country": "United Kingdom",
+   "about": null
+  },
+  {
    "id": "2647014",
    "league": "boxing",
    "name": "Jaron Ennis vs Josh Kelly",
@@ -372,5 +372,5 @@
    "zuffa": true
   }
  ],
- "generated": "2026-12-24T09:28:31Z"
+ "generated": "2026-12-25T09:28:33Z"
 }
