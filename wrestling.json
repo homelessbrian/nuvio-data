@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-24",
-  "to": "2027-01-08"
+  "from": "2026-12-25",
+  "to": "2027-01-09"
  },
  "leagues": [
   {
@@ -51,28 +51,6 @@
   }
  ],
  "events": [
-  {
-   "id": "2620185",
-   "league": "aew",
-   "name": "Dynamite #377 Holiday Bash",
-   "start": "2026-12-24T01:00:00Z",
-   "hasTime": true,
-   "venue": "Wintrust Arena",
-   "city": null,
-   "country": "United States",
-   "about": null
-  },
-  {
-   "id": "2646698",
-   "league": "boxing",
-   "name": "Jake Paul vs Cédric Doumbé",
-   "start": "2026-12-24T12:30:00Z",
-   "hasTime": true,
-   "venue": "Coca-Cola Arena",
-   "city": null,
-   "country": "United Arab Emirates",
-   "about": null
-  },
   {
    "id": "2646980",
    "league": "wwe",
@@ -305,6 +283,17 @@
    "about": null
   },
   {
+   "id": "zuffa:2027-01-29:zuffa-boxing-15",
+   "name": "Zuffa Boxing 15: Berlanga vs Coyle",
+   "start": "2027-01-29T00:00:00Z",
+   "hasTime": false,
+   "zuffa": true,
+   "venue": "Cosmopolitan of Las Vegas",
+   "city": "Paradise",
+   "country": "United States",
+   "league": "boxing"
+  },
+  {
    "id": "2647013",
    "league": "boxing",
    "name": "Daniel Dubois vs Joseph Parker",
@@ -338,6 +327,34 @@
    "about": null
   },
   {
+   "id": "zuffa:2027-02-05:zuffa-boxing-16",
+   "name": "Zuffa Boxing 16: Hitchins vs Rodriguez",
+   "start": "2027-02-05T00:00:00Z",
+   "hasTime": false,
+   "zuffa": true,
+   "venue": "Borgata Hotel Casino & Spa",
+   "city": "Atlantic City",
+   "country": "United States",
+   "results": [
+    {
+     "pos": "",
+     "name": "Richardson Hitchins v Julian Rodriguez",
+     "detail": "Welterweight, 10 rds"
+    },
+    {
+     "pos": "",
+     "name": "Jalil Hackett v Serhii Bohachuk",
+     "detail": "Middleweight, 10 rds"
+    },
+    {
+     "pos": "",
+     "name": "Andreas Katzourakis v Leo Ruiz",
+     "detail": "Middleweight, 10 rds"
+    }
+   ],
+   "league": "boxing"
+  },
+  {
    "id": "2620190",
    "league": "aew",
    "name": "Dynasty",
@@ -360,6 +377,49 @@
    "about": null
   },
   {
+   "id": "zuffa:2027-02-27:zuffa-boxing-17",
+   "name": "Zuffa Boxing 17: Bakole vs TBA",
+   "start": "2027-02-27T00:00:00Z",
+   "hasTime": false,
+   "zuffa": true,
+   "venue": "Copper Box Arena",
+   "city": "London",
+   "country": "England",
+   "results": [
+    {
+     "pos": "",
+     "name": "Martin Bakole v TBA",
+     "detail": "Heavyweight, 10 rds"
+    },
+    {
+     "pos": "",
+     "name": "Johnny Fisher v TBA",
+     "detail": "Heavyweight, 10 rds"
+    },
+    {
+     "pos": "",
+     "name": "Lucas Roehrig v TBA",
+     "detail": "Cruiserweight, 8 rds"
+    },
+    {
+     "pos": "",
+     "name": "Kayla Allen v TBA",
+     "detail": "Super Lightweight, 6 rds"
+    },
+    {
+     "pos": "",
+     "name": "Vinnie Kemp v TBA",
+     "detail": "Middleweight, 4 rds"
+    },
+    {
+     "pos": "",
+     "name": "Fred Pullen v TBA",
+     "detail": "Lightweight, 4 rds"
+    }
+   ],
+   "league": "boxing"
+  },
+  {
    "id": "2649990",
    "league": "boxing",
    "name": "Zuffa Boxing: Inoue vs Carrington",
@@ -372,5 +432,5 @@
    "zuffa": true
   }
  ],
- "generated": "2026-12-25T09:28:33Z"
+ "generated": "2026-12-26T09:24:18Z"
 }
