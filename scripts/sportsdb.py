@@ -259,7 +259,8 @@ def resolve(items, summary):
 
 # ------------------------------------------------------------------ games and events
 
-FINISHED = {"ft", "aet", "pen", "match finished", "after pen.", "after extra time", "finished", "ap", "fin"}
+FINISHED = {"ft", "aot", "aet", "pen", "match finished", "after pen.", "after extra time", "finished", "ap", "fin"}
+OVERTIME = {"aot", "aet", "ap", "pen", "after extra time", "after pen."}
 OFF = {"pst", "postponed", "canc", "cancelled", "canceled", "abd", "abandoned", "susp", "suspended", "awd", "wo"}
 LIVE = {"1h", "2h", "ht", "et", "bt", "p", "live", "in play", "first half", "second half", "half time", "break time", "int"}
 
@@ -338,6 +339,8 @@ def team_event(e, now, minutes):
         out["status"] = (progress + "'") if progress.isdigit() else (status.upper() if status else "LIVE")
     elif state == "off":
         out["status"] = "Postponed" if status.lower().startswith("p") else (status or "Off")
+    if state == "post" and status.lower() in OVERTIME:
+        out["ot"] = True
     rnd = to_int(e.get("intRound"))
     if rnd:
         out["round"] = rnd
@@ -345,6 +348,102 @@ def team_event(e, now, minutes):
     if venue:
         out["venue"] = venue
     return out if out["id"] else None
+
+
+def team_label(item, name):
+    """A team's name as guides write it: "Canada U20 Ice Hockey" with drop=U20 Ice Hockey -> "Canada"."""
+    n = (name or "").strip()
+    drop = item.get("drop")
+    if isinstance(drop, str) and n.lower().endswith(" " + drop.lower()):
+        n = n[:-len(drop)].strip()
+    for pair in split_list(item.get("rename")):
+        a, _, b = pair.partition(">")
+        if b.strip() and a.strip().lower() == n.lower():
+            return b.strip()
+    return n
+
+
+def with_labels(item, ev):
+    if ev and "home" in ev:
+        ev["home"], ev["away"] = team_label(item, ev["home"]), team_label(item, ev["away"])
+    return ev
+
+
+GROUP_ROUNDS = 20            # TheSportsDB numbers knockout rounds higher (125, 150, 200...)
+
+
+def group_table(events, first):
+    """
+    A tournament's group tables worked out from its own results (tables line of leagues.txt), for
+    when TheSportsDB has none. Teams that meet in the group rounds are one group; [first] names a
+    team from Group A, B... in order. Ice hockey points: 3 a win, 2 in overtime, 1 for losing there.
+    """
+    games = [e for e in events if 0 < (e.get("round") or 0) <= GROUP_ROUNDS and e.get("state") != "off"]
+    names, group = {}, {}
+    for e in games:
+        for k in ("home", "away"):
+            names[e[k + "Id"]] = e[k]
+            group.setdefault(e[k + "Id"], {e[k + "Id"]})
+        a, b = group[e["homeId"]], group[e["awayId"]]
+        if a is not b:
+            a |= b
+            for t in b:
+                group[t] = a
+    groups = []
+    for g in group.values():
+        if not any(g is x for x in groups):
+            groups.append(g)
+    if not groups or any(len(g) < 3 for g in groups):
+        return []
+    order = [next((g for g in groups if any(names[t].lower() == f.lower() for t in g)), None) for f in first]
+    known = len(order) == len(groups) and all(g is not None for g in order) and len({id(g) for g in order}) == len(groups)
+    if known:
+        groups = order
+    done = [e for e in games if e.get("state") == "post" and e.get("hs") is not None and e.get("as") is not None]
+
+    def tally(team, among):
+        t = {"p": 0, "w": 0, "l": 0, "gd": 0, "gf": 0, "pts": 0}
+        for e in done:
+            if team == e["homeId"] and e["awayId"] in among:
+                f, a = e["hs"], e["as"]
+            elif team == e["awayId"] and e["homeId"] in among:
+                f, a = e["as"], e["hs"]
+            else:
+                continue
+            t["p"] += 1
+            t["w"] += f > a
+            t["l"] += f < a
+            t["gd"] += f - a
+            t["gf"] += f
+            t["pts"] += ((2 if e.get("ot") else 3) if f > a else (1 if e.get("ot") else 0))
+        return t
+
+    out = []
+    for i, g in enumerate(groups):
+        full = {t: tally(t, g) for t in g}
+
+        def key(t):
+            tied = {x for x in g if full[x]["pts"] == full[t]["pts"]}
+            h = tally(t, tied)
+            return (-full[t]["pts"], -h["pts"], -h["gd"], -full[t]["gd"], -full[t]["gf"], names[t].lower())
+        for pos, t in enumerate(sorted(g, key=key), 1):
+            f = full[t]
+            out.append({"pos": pos, "id": t, "name": names[t], "p": f["p"], "w": f["w"], "l": f["l"],
+                        "gd": f["gd"], "pts": f["pts"], "group": chr(65 + i) if known else str(i + 1)})
+    return out
+
+
+def best_table(item, events, rows):
+    """TheSportsDB's table, unless ours (tables=) knows of more games played."""
+    if not isinstance(item.get("tables"), str):
+        return rows
+    ours = group_table(events, split_list(item["tables"]))
+
+    def played(t):
+        return sum(x.get("p") or 0 for x in t)
+    if rows and len(rows) >= len(ours) and all(x.get("group") for x in rows) and played(rows) >= played(ours):
+        return rows
+    return ours or rows
 
 
 def named_event(e, now, minutes):
@@ -502,7 +601,8 @@ def full_run():
                 index.append(old)
             continue
         info = (rows_of(get("lookupleague.php?id=%s" % lid), "leagues") or [{}])[0] or {}
-        name = clean_name(info.get("strLeague") or item.get("name") or lid)
+        listed = clean_name(info.get("strLeague") or item.get("name") or lid)
+        name = item.get("title") or listed
         sport = app_sport(item, info)
         minutes = to_int(item.get("minutes")) or SPORTS.get((info.get("strSport") or "").strip().lower(), ("", 150))[1]
         log("Reading %s (%s)..." % (name, lid))
@@ -512,7 +612,7 @@ def full_run():
         keep_to = (now + dt.timedelta(days=DAYS_AHEAD_MAX)).strftime("%Y-%m-%d")
         events = {}
         for e in rows:
-            ev = team_event(e, now, minutes) if teams_kind else named_event(e, now, minutes)
+            ev = with_labels(item, team_event(e, now, minutes)) if teams_kind else named_event(e, now, minutes)
             if ev and keep_from <= ev["start"][:10] <= keep_to:
                 events[ev["id"]] = ev
         events = sorted(events.values(), key=lambda x: (x["start"], x.get("home") or x.get("name")))
@@ -557,6 +657,10 @@ def full_run():
         upcoming = sum(1 for e in events if e.get("state", "pre") == "pre" and (
             e["start"] >= now.strftime("%Y-%m-%dT%H:%M:%SZ") if e["hasTime"] else e["start"][:10] >= today.isoformat()))
         table_rows = read_table(lid, season, use_logos) if teams_kind and events else []
+        for t in table_rows:
+            t["name"] = team_label(item, t["name"])
+        if teams_kind:
+            table_rows = best_table(item, events, table_rows)
         verdict = "good" if upcoming else ("no events: left out" if not events else "nothing coming up (off season?)")
         table.append("| %s | %s | %s | %s | %s | %d | %d | %s |" % (
             name, sport.title().replace("_", " "), lid, "games" if teams_kind else "events", season, len(events), upcoming, verdict))
@@ -568,9 +672,9 @@ def full_run():
         write_if_changed(os.path.join(OUT_DIR, "%s.json" % lid), data)
         regions = item.get("regions")
         regions = EVERYWHERE if (regions or "").strip().lower() == "everywhere" else split_list(regions)
-        words = [w for w in [name] + split_list(info.get("strLeagueAlternate")) + split_list(item.get("words")) if w]
+        words = [w for w in [name, listed] + split_list(info.get("strLeagueAlternate")) + split_list(item.get("words")) if w]
         entry = {
-            "id": lid, "name": name, "short": short_name(name), "season": season,
+            "id": lid, "name": name, "short": item.get("short") or short_name(name), "season": season,
             "sport": sport, "kind": "teams" if teams_kind else "event", "regions": regions,
             "words": list(dict.fromkeys(words)), "minutes": minutes,
             "tsdbSport": (info.get("strSport") or "").strip(),
@@ -615,6 +719,49 @@ def old_index_entry(lid):
 
 # ------------------------------------------------------------------ scores run
 
+OFTEN_MINUTES = 60           # how old a league marked "often" gets before its games are read again
+
+
+def often_items():
+    try:
+        return {it["id"]: it for it in parse_list(LIST_FILE) if it.get("often") and it.get("id")}
+    except OSError:
+        return {}
+
+
+def read_again(item, data, now, minutes):
+    """
+    A tournament whose later games are only listed once the teams are known ("often"): its season
+    again, about once an hour while it's on. True when the file has to be written.
+    """
+    near = [(now + dt.timedelta(days=d)).strftime("%Y-%m-%d") for d in (-4, 2)]
+    evs = data.get("events") or []
+    if not any(near[0] <= (e.get("start") or "")[:10] <= near[1] for e in evs):
+        return False
+    try:
+        if now - dt.datetime.strptime(data.get("read") or "", "%Y-%m-%dT%H:%M:%SZ") < dt.timedelta(minutes=OFTEN_MINUTES):
+            return False
+    except ValueError:
+        pass
+    season = data.get("season") or ""
+    rows = rows_of(get("eventsseason.php?id=%s&s=%s" % (item["id"], urllib.parse.quote(season))), "events")
+    if not rows:
+        return False
+    keep_from = (now - dt.timedelta(days=TEAM_DAYS_BACK)).strftime("%Y-%m-%d")
+    have = {e["id"]: e for e in evs}
+    for r in rows:
+        ev = with_labels(item, team_event(r, now, minutes))
+        if not ev or ev["start"][:10] < keep_from:
+            continue
+        old = have.get(ev["id"])
+        # The live feed can be ahead of the season list: never back from a score to "not started".
+        if old and ev["state"] == "pre" and old.get("state") in ("in", "post"):
+            continue
+        have[ev["id"]] = ev
+    data["events"] = sorted(have.values(), key=lambda x: (x["start"], x["home"]))
+    data["read"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    return True
+
 def scores_run():
     summary = ["## Sports scores", ""]
     if FREE:
@@ -628,6 +775,7 @@ def scores_run():
         index = json.load(f)
     now = dt.datetime.utcnow()
     files, busy, length, sport_of = {}, [], {}, {}
+    often = often_items()
     for lg in index.get("leagues") or []:
         if lg.get("kind") != "teams":
             continue
@@ -638,6 +786,10 @@ def scores_run():
             data = json.load(f)
         files[lg["id"]] = (p, data)
         length[lg["id"]] = lg.get("minutes", 115)
+        item = often.get(lg["id"])
+        if item and read_again(item, data, now, length[lg["id"]]):
+            data["table"] = best_table(item, data["events"], data.get("table") or [])
+            write_if_changed(p, data)
         sport_of[lg["id"]] = (lg.get("tsdbSport") or "soccer").lower().replace(" ", "_")
         for ev in data.get("events") or []:
             try:
@@ -686,7 +838,7 @@ def scores_run():
             if not u:
                 continue
             merged = dict(ev)
-            for k in ("state", "status", "hs", "as", "start", "hasTime"):
+            for k in ("state", "status", "hs", "as", "start", "hasTime", "ot"):
                 if k in u:
                     merged[k] = u[k]
             if merged.get("state") not in ("in", "off"):
@@ -696,6 +848,8 @@ def scores_run():
                 touched = True
                 changed += 1
         if touched:
+            if lid in often:
+                data["table"] = best_table(often[lid], evs, data.get("table") or [])
             write_if_changed(p, data)
     summary.append("Checked %d league(s); live feeds had %d of our games; %d game(s) changed." % (len(busy), n_live, changed))
     log(summary[-1])

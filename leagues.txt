@@ -17,6 +17,14 @@
 #   app=guide/wwe       Show it under one of the app's own leagues instead of a new one.
 #   brands              Wrestling: logos for its shows (NXT, Raw...), from its teams.
 #   skip=Women, U21     For a group line (below): names containing any of these are left out.
+#   title=, short=      The name and the short name to show, instead of TheSportsDB's.
+#   drop=U20 Ice Hockey Taken off the end of its teams' names, so they read as TV guides write them.
+#   rename=A>B, C>D     Team names to change (after drop).
+#   tables=Sweden, Canada
+#                       A tournament's group tables, worked out from its results when TheSportsDB
+#                       has none: one team from Group A, one from Group B... (change it every year).
+#   often               Its games are read again every hour while it's on (knockout games are only
+#                       listed once the teams are known).
 #   not=4590            For a group line: these league ids are left out (one the app gets elsewhere).
 #
 # A group line adds every league in a country's list whose name contains one of the words:
@@ -154,7 +162,6 @@ NISA | regions=US | words=NISA, National Independent Soccer Association | minute
 5640 | words=CONCACAF W Champions Cup, W Champions Cup | minutes=115
 
 # ---- Requested on Discord (2026-12-03): IIHF men's World Championships, top division and every lower division (followers only)
-# TheSportsDB carries no World Juniors, Women's Worlds or U18s, so those aren't here.
 4976 | words=IIHF World Championship, Ice Hockey World Championship, Mens Ice Hockey World Championships | minutes=150
 5467 | words=IIHF World Championship Division IA, Ice Hockey World Championships Division IA | minutes=150
 5468 | words=IIHF World Championship Division IB, Ice Hockey World Championships Division IB | minutes=150
@@ -184,3 +191,7 @@ NISA | regions=US | words=NISA, National Independent Soccer Association | minute
 # ---- Added 2026-12-22: EuroCup and Spanish ACB basketball (shown by default outside the US/UK/IE/CA/AU)
 4547 | regions=OTHER | words=EuroCup, EuroCup Basketball, BKT EuroCup | minutes=135
 4408 | regions=OTHER | words=Liga ACB, ACB, Liga Endesa | minutes=135
+
+# ---- Requested on Discord: IIHF World Junior Championship (TheSportsDB lists it as "Junior Ice Hockey World Championships")
+# Every December: check tables= still names one team from Group A, then one from Group B.
+5998 | title=IIHF World Junior Championship | short=WJC | regions=US, CA, OTHER | words=World Juniors, World Junior Championship, World Junior Hockey, World Junior Ice Hockey, IIHF World Junior, IIHF U20, Championnat mondial junior, Mondial junior, Junioren-WM, U20 WM, JVM hockey, Nuorten MM | minutes=150 | logos | drop=U20 Ice Hockey | rename=Czech Republic>Czechia | tables=Sweden, Canada | often
