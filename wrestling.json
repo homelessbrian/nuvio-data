@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-25",
-  "to": "2027-01-09"
+  "from": "2026-12-26",
+  "to": "2027-01-10"
  },
  "leagues": [
   {
@@ -291,6 +291,28 @@
    "venue": "Cosmopolitan of Las Vegas",
    "city": "Paradise",
    "country": "United States",
+   "results": [
+    {
+     "pos": "",
+     "name": "Edgar Berlanga v Connor Coyle",
+     "detail": "Super Middleweight, 10 rds"
+    },
+    {
+     "pos": "",
+     "name": "Andy Hiraoka v Ricardo Salas",
+     "detail": "Welterweight, 10 rds"
+    },
+    {
+     "pos": "",
+     "name": "Cain Sandoval v Vlad Panin",
+     "detail": "Welterweight, 10 rds"
+    },
+    {
+     "pos": "",
+     "name": "Omar Trinidad v Azat Hovhannisyan",
+     "detail": "Featherweight, 10 rds"
+    }
+   ],
    "league": "boxing"
   },
   {
@@ -366,6 +388,28 @@
    "about": null
   },
   {
+   "id": "2600292",
+   "league": "aew",
+   "name": "Dynamite #384",
+   "start": "2027-02-10T20:00:00Z",
+   "hasTime": true,
+   "venue": "The O2 Arena",
+   "city": null,
+   "country": "United Kingdom",
+   "about": null
+  },
+  {
+   "id": "2620195",
+   "league": "aew",
+   "name": "Collision #183",
+   "start": "2027-02-10T22:00:00Z",
+   "hasTime": true,
+   "venue": "The O2 Arena",
+   "city": null,
+   "country": "United Kingdom",
+   "about": null
+  },
+  {
    "id": "2647014",
    "league": "boxing",
    "name": "Jaron Ennis vs Josh Kelly",
@@ -432,5 +476,5 @@
    "zuffa": true
   }
  ],
- "generated": "2026-12-26T09:24:18Z"
+ "generated": "2026-12-27T09:30:04Z"
 }
