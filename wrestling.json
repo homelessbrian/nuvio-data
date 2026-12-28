@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-26",
-  "to": "2027-01-10"
+  "from": "2026-12-27",
+  "to": "2027-01-11"
  },
  "leagues": [
   {
@@ -52,34 +52,12 @@
  ],
  "events": [
   {
-   "id": "2646980",
-   "league": "wwe",
-   "name": "SmackDown #1427",
-   "start": "2026-12-26T01:00:00Z",
-   "hasTime": true,
-   "venue": "Capital One Arena",
-   "city": null,
-   "country": "United States",
-   "about": null
-  },
-  {
    "id": "2620184",
    "league": "aew",
    "name": "Collision #176 Holiday Bash",
    "start": "2026-12-27T01:00:00Z",
    "hasTime": true,
    "venue": "Wintrust Arena",
-   "city": null,
-   "country": "United States",
-   "about": null
-  },
-  {
-   "id": "2624428",
-   "league": "wwe",
-   "name": "RAW #1753",
-   "start": "2026-12-28T00:00:00Z",
-   "hasTime": true,
-   "venue": "Benchmark International Arena",
    "city": null,
    "country": "United States",
    "about": null
@@ -93,6 +71,17 @@
    "venue": "WWE Performance Center",
    "city": null,
    "country": "Falkland Islands",
+   "about": null
+  },
+  {
+   "id": "2624428",
+   "league": "wwe",
+   "name": "RAW #1753",
+   "start": "2026-12-29T01:00:00Z",
+   "hasTime": true,
+   "venue": "Benchmark International Arena",
+   "city": null,
+   "country": "United States",
    "about": null
   },
   {
@@ -151,6 +140,17 @@
    "about": null
   },
   {
+   "id": "2939797",
+   "league": "boxing",
+   "name": "Amanda Serrano vs Skye Falzon",
+   "start": "2027-01-09T00:00:00Z",
+   "hasTime": true,
+   "venue": null,
+   "city": null,
+   "country": "Puerto Rico",
+   "about": null
+  },
+  {
    "id": "2656325",
    "league": "aew",
    "name": "Collision #178",
@@ -168,6 +168,17 @@
    "start": "2027-01-11T00:00:00Z",
    "hasTime": true,
    "venue": "Toyota Arena",
+   "city": null,
+   "country": "Japan",
+   "about": null
+  },
+  {
+   "id": "2939798",
+   "league": "boxing",
+   "name": "Shokichi Iwata vs Rene Santiago",
+   "start": "2027-01-11T00:00:00Z",
+   "hasTime": true,
+   "venue": null,
    "city": null,
    "country": "Japan",
    "about": null
@@ -236,6 +247,17 @@
    "venue": "Co-op Live",
    "city": null,
    "country": "United Kingdom",
+   "about": null
+  },
+  {
+   "id": "2939799",
+   "league": "boxing",
+   "name": "Arnold Barboza Jr vs Oscar Duarte",
+   "start": "2027-01-23T00:00:00Z",
+   "hasTime": true,
+   "venue": null,
+   "city": null,
+   "country": "United States",
    "about": null
   },
   {
@@ -377,6 +399,28 @@
    "league": "boxing"
   },
   {
+   "id": "2939802",
+   "league": "boxing",
+   "name": "Moses Itauma vs Arslanbek Makhmudov",
+   "start": "2027-02-06T00:00:00Z",
+   "hasTime": true,
+   "venue": null,
+   "city": null,
+   "country": "United Kingdom",
+   "about": null
+  },
+  {
+   "id": "2939800",
+   "league": "boxing",
+   "name": "Ryan Garcia vs Teofimo Lopez",
+   "start": "2027-02-06T00:00:00Z",
+   "hasTime": true,
+   "venue": null,
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
    "id": "2620190",
    "league": "aew",
    "name": "Dynasty",
@@ -407,6 +451,17 @@
    "venue": "The O2 Arena",
    "city": null,
    "country": "United Kingdom",
+   "about": null
+  },
+  {
+   "id": "2939801",
+   "league": "boxing",
+   "name": "Junto Nakatani vs Ramon Cardenas",
+   "start": "2027-02-14T00:00:00Z",
+   "hasTime": true,
+   "venue": null,
+   "city": null,
+   "country": "Japan",
    "about": null
   },
   {
@@ -464,6 +519,17 @@
    "league": "boxing"
   },
   {
+   "id": "2939803",
+   "league": "boxing",
+   "name": "Chris Eubank Jr vs Kell Brook",
+   "start": "2027-03-06T00:00:00Z",
+   "hasTime": true,
+   "venue": null,
+   "city": null,
+   "country": "United Kingdom",
+   "about": null
+  },
+  {
    "id": "2649990",
    "league": "boxing",
    "name": "Zuffa Boxing: Inoue vs Carrington",
@@ -476,5 +542,5 @@
    "zuffa": true
   }
  ],
- "generated": "2026-12-27T09:30:04Z"
+ "generated": "2026-12-28T09:23:43Z"
 }
