@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-27",
-  "to": "2027-01-11"
+  "from": "2026-12-28",
+  "to": "2027-01-12"
  },
  "leagues": [
   {
@@ -52,12 +52,12 @@
  ],
  "events": [
   {
-   "id": "2620184",
-   "league": "aew",
-   "name": "Collision #176 Holiday Bash",
-   "start": "2026-12-27T01:00:00Z",
+   "id": "2624428",
+   "league": "wwe",
+   "name": "RAW #1753",
+   "start": "2026-12-29T01:00:00Z",
    "hasTime": true,
-   "venue": "Wintrust Arena",
+   "venue": "Benchmark International Arena",
    "city": null,
    "country": "United States",
    "about": null
@@ -66,20 +66,9 @@
    "id": "2653274",
    "league": "wwe",
    "name": "NXT #870",
-   "start": "2026-12-29T00:00:00Z",
+   "start": "2026-12-30T01:00:00Z",
    "hasTime": true,
    "venue": "WWE Performance Center",
-   "city": null,
-   "country": "Falkland Islands",
-   "about": null
-  },
-  {
-   "id": "2624428",
-   "league": "wwe",
-   "name": "RAW #1753",
-   "start": "2026-12-29T01:00:00Z",
-   "hasTime": true,
-   "venue": "Benchmark International Arena",
    "city": null,
    "country": "United States",
    "about": null
@@ -168,17 +157,6 @@
    "start": "2027-01-11T00:00:00Z",
    "hasTime": true,
    "venue": "Toyota Arena",
-   "city": null,
-   "country": "Japan",
-   "about": null
-  },
-  {
-   "id": "2939798",
-   "league": "boxing",
-   "name": "Shokichi Iwata vs Rene Santiago",
-   "start": "2027-01-11T00:00:00Z",
-   "hasTime": true,
-   "venue": null,
    "city": null,
    "country": "Japan",
    "about": null
@@ -465,6 +443,17 @@
    "about": null
   },
   {
+   "id": "2941006",
+   "league": "boxing",
+   "name": "Caroline Dubois vs Stephanie Han",
+   "start": "2027-02-20T00:00:00Z",
+   "hasTime": true,
+   "venue": "GECU Arena at the Don Haskins Center",
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
    "id": "2647014",
    "league": "boxing",
    "name": "Jaron Ennis vs Josh Kelly",
@@ -542,5 +531,5 @@
    "zuffa": true
   }
  ],
- "generated": "2026-12-28T09:23:43Z"
+ "generated": "2026-12-29T09:23:20Z"
 }
