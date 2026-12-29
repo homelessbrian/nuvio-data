@@ -446,14 +446,23 @@ def best_table(item, events, rows):
     return ours or rows
 
 
-def named_event(e, now, minutes):
-    """A race session, a fight card, a wrestling show: a name, not two teams."""
+def named_event(e, now, minutes, races=False):
+    """
+    A race session, a fight card, a wrestling show: a name, not two teams. [races] (winter sports):
+    midnight means no start time is known yet, and the place is added to names that leave it out.
+    """
     if (e.get("strStatus") or "").strip().lower() in OFF:
         return None
     name = (e.get("strEvent") or "").strip()
     start, has_time = start_of(e)
     if not name or start is None:
         return None
+    if races:
+        if (start.hour, start.minute) == (0, 0):
+            has_time = False
+        place = (e.get("strCity") or e.get("strVenue") or "").strip()
+        if place and " at " not in name and norm(place) not in norm(name):
+            name = "%s at %s" % (name, place)
     out = {"id": str(e.get("idEvent") or "%s:%s" % (name, start.isoformat())), "name": name,
            "start": start.strftime("%Y-%m-%dT%H:%M:%SZ"), "hasTime": has_time}
     for k, f in (("venue", "strVenue"), ("city", "strCity"), ("country", "strCountry")):
@@ -469,8 +478,11 @@ def named_event(e, now, minutes):
     return out
 
 
-def season_events(lid, info, today):
-    """The current season's events (with TheSportsDB's season names tried in every form)."""
+def season_events(lid, info, today, races=False):
+    """
+    The current season's events (with TheSportsDB's season names tried in every form). [races]: a
+    winter still labelled "2026" when it's over is followed by "2026-2027", not "2027".
+    """
     season = (info.get("strCurrentSeason") or "").strip()
     tried = []
     y = today.year
@@ -486,6 +498,8 @@ def season_events(lid, info, today):
             if m and max((r.get("dateEvent") or "") for r in rows) < today.isoformat():
                 a = int(m.group(1)) + 1
                 nxt = "%d-%d" % (a, int(m.group(2)) + 1) if m.group(2) else str(a)
+                if races and not m.group(2):
+                    nxt = "%d-%d" % (a - 1, a)
                 more = rows_of(get("eventsseason.php?id=%s&s=%s" % (lid, urllib.parse.quote(nxt))), "events")
                 if more:
                     s = nxt
@@ -606,13 +620,14 @@ def full_run():
         sport = app_sport(item, info)
         minutes = to_int(item.get("minutes")) or SPORTS.get((info.get("strSport") or "").strip().lower(), ("", 150))[1]
         log("Reading %s (%s)..." % (name, lid))
-        rows, season = season_events(lid, info, today)
+        races = bool(item.get("races"))
+        rows, season = season_events(lid, info, today, races)
         teams_kind = sum(1 for e in rows if e.get("strHomeTeam") and e.get("strAwayTeam")) * 2 > len(rows) if rows else False
         keep_from = (now - dt.timedelta(days=TEAM_DAYS_BACK if teams_kind else EVENT_DAYS_BACK)).strftime("%Y-%m-%d")
         keep_to = (now + dt.timedelta(days=DAYS_AHEAD_MAX)).strftime("%Y-%m-%d")
         events = {}
         for e in rows:
-            ev = with_labels(item, team_event(e, now, minutes)) if teams_kind else named_event(e, now, minutes)
+            ev = with_labels(item, team_event(e, now, minutes)) if teams_kind else named_event(e, now, minutes, races)
             if ev and keep_from <= ev["start"][:10] <= keep_to:
                 events[ev["id"]] = ev
         events = sorted(events.values(), key=lambda x: (x["start"], x.get("home") or x.get("name")))
@@ -620,7 +635,8 @@ def full_run():
             # The same show listed twice a day apart (TheSportsDB does this): once.
             seen, unique = {}, []
             for ev in events:
-                k = norm(ev["name"])
+                # Races: the same discipline again the next day is another race.
+                k = norm(ev["name"]) + (ev["start"][:10] if races else "")
                 when = dt.datetime.strptime(ev["start"], "%Y-%m-%dT%H:%M:%SZ")
                 if k in seen and when - seen[k][0] <= dt.timedelta(days=2):
                     first = seen[k][1]

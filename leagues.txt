@@ -25,6 +25,8 @@
 #                       has none: one team from Group A, one from Group B... (change it every year).
 #   often               Its games are read again every hour while it's on (knockout games are only
 #                       listed once the teams are known).
+#   races               Winter sports: the same race name on two days is two races, a midnight start means
+#                       the time isn't known yet, and the place is added to names without one.
 #   not=4590            For a group line: these league ids are left out (one the app gets elsewhere).
 #
 # A group line adds every league in a country's list whose name contains one of the words:
@@ -195,3 +197,20 @@ NISA | regions=US | words=NISA, National Independent Soccer Association | minute
 # ---- Requested on Discord: IIHF World Junior Championship (TheSportsDB lists it as "Junior Ice Hockey World Championships")
 # Every December: check tables= still names one team from Group A, then one from Group B.
 5998 | title=IIHF World Junior Championship | short=WJC | regions=US, CA, OTHER | words=World Juniors, World Junior Championship, World Junior Hockey, World Junior Ice Hockey, IIHF World Junior, IIHF U20, Championnat mondial junior, Mondial junior, Junioren-WM, U20 WM, JVM hockey, Nuorten MM | minutes=150 | logos | drop=U20 Ice Hockey | rename=Czech Republic>Czechia | tables=Sweden, Canada | often
+
+# ---- Winter sports (requested on Discord, 2026-12-29). Biathlon, alpine skiing and ski jumping are
+# shown by default outside the US/UK/IE/CA/AU; the others only for people who follow them.
+5342 | races | short=BIATHLON | regions=OTHER | words=Biathlon, IBU World Cup, Biathlon-Weltcup, Coupe du monde de biathlon, Skiskyting, Skidskytte, Ampumahiihto, Coppa del Mondo di biathlon | minutes=105
+5625 | races | title=Alpine Skiing World Cup | short=ALPINE | regions=OTHER | words=Alpine Skiing, FIS Alpine, Ski Alpin, Alpine Ski World Cup, Sci alpino, Alpint, Alppihiihto, Esquí alpino, Narciarstwo alpejskie | minutes=150
+5724 | races | title=Ski Jumping World Cup | short=SKI JUMP | regions=OTHER | words=Ski Jumping, Skispringen, Four Hills, Vierschanzentournee, Saut à ski, Skoki narciarskie, Backhoppning, Mäkihyppy, Salto con gli sci | minutes=150
+5722 | races | title=Cross-Country Skiing World Cup | short=XC SKI | words=Cross-Country Skiing, Cross Country Skiing, Tour de Ski, Langlauf, Ski de fond, Langrenn, Längdskidor, Maastohiihto, Sci di fondo | minutes=120
+5725 | races | title=Nordic Combined World Cup | short=NORDIC | words=Nordic Combined, Nordische Kombination, Combiné nordique, Combinata nordica | minutes=120
+5723 | races | title=Freestyle Skiing World Cup | short=FREESTYLE | words=Freestyle Skiing, FIS Freestyle, Moguls | minutes=120
+5726 | races | title=Ski Cross World Cup | short=SKI X | words=Ski Cross, Skicross | minutes=120
+5727 | races | title=Freeski Park and Pipe World Cup | short=FREESKI | words=Freeski, FIS Freeski | minutes=120
+5728 | races | title=Snowboard Cross World Cup | short=SBX | words=Snowboard Cross, Snowboardcross | minutes=120
+5729 | races | title=Snowboard Park and Pipe World Cup | short=SNOWBOARD | words=Snowboard, FIS Snowboard | minutes=120
+5730 | races | title=Snowboard Alpine World Cup | short=SB ALPINE | words=Snowboard Alpine, Parallel Slalom | minutes=120
+# Figure skating's Grand Prix (autumn). Bobsleigh, luge, curling and speed skating: only the
+# Olympics were found on TheSportsDB.
+5753 | races | title=Figure Skating Grand Prix | short=SKATING | words=Figure Skating, ISU Grand Prix, Eiskunstlauf, Patinage artistique | minutes=150
