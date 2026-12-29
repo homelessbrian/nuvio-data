@@ -30,6 +30,7 @@ internal class JsonSkim private constructor() {
     companion object {
         val SCOREBOARD = JsonSkim()
         val SCHEDULE = SCOREBOARD
+        val GAME_ODDS = SCOREBOARD
         val TEAMS = SCOREBOARD
         val STANDINGS = SCOREBOARD
         val SAVED_GAMES = SCOREBOARD
