@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-28",
-  "to": "2027-01-12"
+  "from": "2026-12-29",
+  "to": "2027-01-13"
  },
  "leagues": [
   {
@@ -102,6 +102,17 @@
    "start": "2027-01-02T01:00:00Z",
    "hasTime": true,
    "venue": "Gateway Center Arena",
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
+   "id": "2941535",
+   "league": "boxing",
+   "name": "Armando Martinez Jr vs Eridson Garcia",
+   "start": "2027-01-03T00:00:00Z",
+   "hasTime": true,
+   "venue": "Seminole Hard Rock Hotel & Casino Hollywood",
    "city": null,
    "country": "United States",
    "about": null
@@ -327,6 +338,17 @@
    "about": null
   },
   {
+   "id": "2941533",
+   "league": "boxing",
+   "name": "Lindolfo Delgado vs Arthur Biyarslanov",
+   "start": "2027-01-30T00:00:00Z",
+   "hasTime": true,
+   "venue": "Bleaulive Theatre",
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
    "id": "2657254",
    "league": "aew",
    "name": "Dynamite #383",
@@ -349,14 +371,15 @@
    "about": null
   },
   {
-   "id": "zuffa:2027-02-05:zuffa-boxing-16",
+   "id": "2941534",
+   "league": "boxing",
    "name": "Zuffa Boxing 16: Hitchins vs Rodriguez",
    "start": "2027-02-05T00:00:00Z",
-   "hasTime": false,
-   "zuffa": true,
-   "venue": "Borgata Hotel Casino & Spa",
+   "hasTime": true,
+   "venue": "Borgata Hotel",
    "city": "Atlantic City",
    "country": "United States",
+   "about": null,
    "results": [
     {
      "pos": "",
@@ -374,7 +397,7 @@
      "detail": "Middleweight, 10 rds"
     }
    ],
-   "league": "boxing"
+   "zuffa": true
   },
   {
    "id": "2939802",
@@ -531,5 +554,5 @@
    "zuffa": true
   }
  ],
- "generated": "2026-12-29T09:23:20Z"
+ "generated": "2026-12-30T09:23:59Z"
 }
