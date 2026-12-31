@@ -214,3 +214,12 @@ NISA | regions=US | words=NISA, National Independent Soccer Association | minute
 # Figure skating's Grand Prix (autumn). Bobsleigh, luge, curling and speed skating: only the
 # Olympics were found on TheSportsDB.
 5753 | races | title=Figure Skating Grand Prix | short=SKATING | words=Figure Skating, ISU Grand Prix, Eiskunstlauf, Patinage artistique | minutes=150
+
+# ---- Requested on Discord (2026-12-31): Israeli football and basketball (the top leagues and the basketball cup are
+# shown by default outside the US/UK/IE/CA/AU; second tiers only for people who follow them). Football's State Cup and
+# Toto Cup weren't found on TheSportsDB.
+4644 | regions=OTHER | words=Israeli Premier League, Israel Premier League, Ligat HaAl, Ligat Ha'al | minutes=115
+4966 | words=Liga Leumit, Israeli Liga Leumit | minutes=115
+4474 | regions=OTHER | words=Israeli Basketball Premier League, Israeli Basketball Super League, Winner League, Ligat Winner | minutes=135
+5271 | words=Israeli Basketball National League | minutes=135
+5595 | regions=OTHER | words=Israeli Basketball State Cup, Israeli Basketball Cup | minutes=135
