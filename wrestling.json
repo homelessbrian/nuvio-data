@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-31",
-  "to": "2027-01-15"
+  "from": "2027-01-01",
+  "to": "2027-01-16"
  },
  "leagues": [
   {
@@ -52,32 +52,10 @@
  ],
  "events": [
   {
-   "id": "2943365",
-   "league": "wwe",
-   "name": "Main Event #744",
-   "start": "2026-12-31T01:00:00Z",
-   "hasTime": true,
-   "venue": null,
-   "city": null,
-   "country": "United States",
-   "about": null
-  },
-  {
-   "id": "2646737",
-   "league": "boxing",
-   "name": "U-Next Boxing 8",
-   "start": "2026-12-31T05:00:00Z",
-   "hasTime": true,
-   "venue": null,
-   "city": null,
-   "country": "Japan",
-   "about": null
-  },
-  {
    "id": "2600291",
    "league": "aew",
    "name": "Dynamite #378 New Year's Smash",
-   "start": "2027-01-02T01:00:00Z",
+   "start": "2027-01-01T20:45:00Z",
    "hasTime": true,
    "venue": "Gateway Center Arena",
    "city": null,
@@ -110,7 +88,7 @@
    "id": "2620192",
    "league": "aew",
    "name": "Collision #177 New Year's Smash",
-   "start": "2027-01-03T01:00:00Z",
+   "start": "2027-01-03T00:30:00Z",
    "hasTime": true,
    "venue": "Gateway Center Arena",
    "city": null,
@@ -121,7 +99,7 @@
    "id": "2943085",
    "league": "wwe",
    "name": "RAW #1755",
-   "start": "2027-01-04T00:00:00Z",
+   "start": "2027-01-05T00:30:00Z",
    "hasTime": true,
    "venue": "Frost Bank Center",
    "city": null,
@@ -132,7 +110,7 @@
    "id": "2943086",
    "league": "wwe",
    "name": "NXT #871",
-   "start": "2027-01-05T00:00:00Z",
+   "start": "2027-01-06T01:00:00Z",
    "hasTime": true,
    "venue": "WWE Performance Center",
    "city": null,
@@ -143,7 +121,7 @@
    "id": "2656324",
    "league": "aew",
    "name": "Dynamite #379",
-   "start": "2027-01-07T01:00:00Z",
+   "start": "2027-01-07T00:30:00Z",
    "hasTime": true,
    "venue": "H-E-B Center At Cedar Park",
    "city": null,
@@ -154,7 +132,7 @@
    "id": "2943088",
    "league": "wwe",
    "name": "SmackDown #1429",
-   "start": "2027-01-08T00:00:00Z",
+   "start": "2027-01-09T00:30:00Z",
    "hasTime": true,
    "venue": "FedExForum",
    "city": null,
@@ -176,7 +154,7 @@
    "id": "2656325",
    "league": "aew",
    "name": "Collision #178",
-   "start": "2027-01-10T01:00:00Z",
+   "start": "2027-01-10T00:30:00Z",
    "hasTime": true,
    "venue": "Esports Stadium Arlington",
    "city": null,
@@ -198,7 +176,7 @@
    "id": "2943094",
    "league": "wwe",
    "name": "RAW #1756",
-   "start": "2027-01-11T00:00:00Z",
+   "start": "2027-01-12T00:30:00Z",
    "hasTime": true,
    "venue": "United Center",
    "city": null,
@@ -209,9 +187,9 @@
    "id": "2656326",
    "league": "aew",
    "name": "Dynamite #380",
-   "start": "2027-01-14T01:00:00Z",
+   "start": "2027-01-14T00:30:00Z",
    "hasTime": true,
-   "venue": null,
+   "venue": "Payne Arena",
    "city": null,
    "country": "United States",
    "about": null
@@ -220,7 +198,7 @@
    "id": "2599798",
    "league": "wwe",
    "name": "SmackDown #1430",
-   "start": "2027-01-15T00:00:00Z",
+   "start": "2027-01-15T18:30:00Z",
    "hasTime": true,
    "venue": "Forest National",
    "city": null,
@@ -228,10 +206,32 @@
    "about": null
   },
   {
+   "id": "2943923",
+   "league": "boxing",
+   "name": "Molly McCann vs Chloe Watson",
+   "start": "2027-01-16T00:00:00Z",
+   "hasTime": true,
+   "venue": "Echo Arena",
+   "city": null,
+   "country": "England",
+   "about": null
+  },
+  {
+   "id": "2949597",
+   "league": "wwe",
+   "name": "Road to Royal Rumble",
+   "start": "2027-01-16T18:30:00Z",
+   "hasTime": true,
+   "venue": "PreZero Arena Gliwice",
+   "city": null,
+   "country": "Poland",
+   "about": null
+  },
+  {
    "id": "2656328",
    "league": "aew",
    "name": "Collision #179",
-   "start": "2027-01-17T01:00:00Z",
+   "start": "2027-01-17T00:30:00Z",
    "hasTime": true,
    "venue": "Esports Stadium Arlington",
    "city": null,
@@ -241,8 +241,8 @@
   {
    "id": "2599799",
    "league": "wwe",
-   "name": "RAW #1756",
-   "start": "2027-01-18T00:00:00Z",
+   "name": "RAW #1757",
+   "start": "2027-01-18T19:30:00Z",
    "hasTime": true,
    "venue": "OVO Hydro",
    "city": null,
@@ -253,7 +253,7 @@
    "id": "2656327",
    "league": "aew",
    "name": "Dynamite #381 Maximum Carnage",
-   "start": "2027-01-21T01:00:00Z",
+   "start": "2027-01-21T00:30:00Z",
    "hasTime": true,
    "venue": "UNO Lakefront Arena",
    "city": null,
@@ -264,7 +264,7 @@
    "id": "2599800",
    "league": "wwe",
    "name": "SmackDown #1431",
-   "start": "2027-01-22T00:00:00Z",
+   "start": "2027-01-22T19:30:00Z",
    "hasTime": true,
    "venue": "Co-op Live",
    "city": null,
@@ -294,10 +294,21 @@
    "about": null
   },
   {
+   "id": "2949599",
+   "league": "wwe",
+   "name": "Road to Royal Rumble",
+   "start": "2027-01-23T18:30:00Z",
+   "hasTime": true,
+   "venue": "Avicii Arena",
+   "city": null,
+   "country": "Sweden",
+   "about": null
+  },
+  {
    "id": "2656329",
    "league": "aew",
    "name": "Collision #180",
-   "start": "2027-01-24T01:00:00Z",
+   "start": "2027-01-24T00:30:00Z",
    "hasTime": true,
    "venue": "Esports Stadium Arlington",
    "city": null,
@@ -307,8 +318,8 @@
   {
    "id": "2599801",
    "league": "wwe",
-   "name": "RAW #1757",
-   "start": "2027-01-25T00:00:00Z",
+   "name": "RAW #1758",
+   "start": "2027-01-25T19:30:00Z",
    "hasTime": true,
    "venue": "3Arena",
    "city": null,
@@ -316,12 +327,34 @@
    "about": null
   },
   {
+   "id": "2943924",
+   "league": "boxing",
+   "name": "Imam Khataev vs Manuel Gallegos",
+   "start": "2027-01-28T00:00:00Z",
+   "hasTime": true,
+   "venue": "Cabaret du Casino de Montreal",
+   "city": null,
+   "country": "Canada",
+   "about": null
+  },
+  {
+   "id": "2950308",
+   "league": "aew",
+   "name": "Collision #181",
+   "start": "2027-01-28T00:30:00Z",
+   "hasTime": true,
+   "venue": "Tucson Arena",
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
    "id": "2657252",
    "league": "aew",
    "name": "Dynamite #382",
-   "start": "2027-01-28T01:00:00Z",
+   "start": "2027-01-28T00:30:00Z",
    "hasTime": true,
-   "venue": null,
+   "venue": "Tucson Arena",
    "city": null,
    "country": "United States",
    "about": null
@@ -382,12 +415,34 @@
    "about": null
   },
   {
-   "id": "2657254",
-   "league": "aew",
-   "name": "Dynamite #383",
-   "start": "2027-02-04T00:00:00Z",
+   "id": "2949601",
+   "league": "wwe",
+   "name": "SmackDown #1432",
+   "start": "2027-01-30T00:30:00Z",
    "hasTime": true,
-   "venue": "Smart Financial Centre At Sugar Land",
+   "venue": "Moda Center",
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
+   "id": "2949602",
+   "league": "wwe",
+   "name": "Road to Royal Rumble",
+   "start": "2027-01-31T03:30:00Z",
+   "hasTime": true,
+   "venue": "Rogers Arena",
+   "city": null,
+   "country": "Canada",
+   "about": null
+  },
+  {
+   "id": "2949603",
+   "league": "wwe",
+   "name": "RAW #1759",
+   "start": "2027-02-02T00:30:00Z",
+   "hasTime": true,
+   "venue": "Climate Pledge Arena",
    "city": null,
    "country": "United States",
    "about": null
@@ -396,9 +451,42 @@
    "id": "2657253",
    "league": "aew",
    "name": "Collision #182",
-   "start": "2027-02-04T01:00:00Z",
+   "start": "2027-02-04T00:30:00Z",
    "hasTime": true,
    "venue": "Smart Financial Centre At Sugar Land",
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
+   "id": "2657254",
+   "league": "aew",
+   "name": "Dynamite #383",
+   "start": "2027-02-04T00:30:00Z",
+   "hasTime": true,
+   "venue": "Smart Financial Centre At Sugar Land",
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
+   "id": "2943926",
+   "league": "boxing",
+   "name": "Harlem Eubank vs Greg Outlaw",
+   "start": "2027-02-05T00:00:00Z",
+   "hasTime": true,
+   "venue": "Brighton Centre",
+   "city": null,
+   "country": "England",
+   "about": null
+  },
+  {
+   "id": "2943925",
+   "league": "boxing",
+   "name": "Oshae Jones vs Femke Hermans",
+   "start": "2027-02-05T00:00:00Z",
+   "hasTime": true,
+   "venue": "Casino Del Sol",
    "city": null,
    "country": "United States",
    "about": null
@@ -433,6 +521,17 @@
    "zuffa": true
   },
   {
+   "id": "2949604",
+   "league": "wwe",
+   "name": "SmackDown #1433",
+   "start": "2027-02-05T00:00:00Z",
+   "hasTime": true,
+   "venue": "Desert Diamond Arena",
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
    "id": "2939802",
    "league": "boxing",
    "name": "Moses Itauma vs Arslanbek Makhmudov",
@@ -455,14 +554,36 @@
    "about": null
   },
   {
+   "id": "2949605",
+   "league": "wwe",
+   "name": "Royal Rumble",
+   "start": "2027-02-06T23:00:00Z",
+   "hasTime": true,
+   "venue": "State Farm Stadium",
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
    "id": "2620190",
    "league": "aew",
    "name": "Dynasty",
-   "start": "2027-02-08T01:00:00Z",
+   "start": "2027-02-07T17:00:00Z",
    "hasTime": true,
    "venue": "M&S Bank Arena",
    "city": null,
    "country": "United Kingdom",
+   "about": null
+  },
+  {
+   "id": "2949606",
+   "league": "wwe",
+   "name": "RAW #1760",
+   "start": "2027-02-09T00:30:00Z",
+   "hasTime": true,
+   "venue": "Honda Center",
+   "city": null,
+   "country": "United States",
    "about": null
   },
   {
@@ -488,6 +609,17 @@
    "about": null
   },
   {
+   "id": "2949607",
+   "league": "wwe",
+   "name": "SmackDown #1434",
+   "start": "2027-02-13T00:30:00Z",
+   "hasTime": true,
+   "venue": "American Airlines Center",
+   "city": null,
+   "country": "United States",
+   "about": null
+  },
+  {
    "id": "2939801",
    "league": "boxing",
    "name": "Junto Nakatani vs Ramon Cardenas",
@@ -496,6 +628,17 @@
    "venue": null,
    "city": null,
    "country": "Japan",
+   "about": null
+  },
+  {
+   "id": "2949608",
+   "league": "wwe",
+   "name": "RAW #1761",
+   "start": "2027-02-16T00:30:00Z",
+   "hasTime": true,
+   "venue": "State Farm Arena",
+   "city": null,
+   "country": "United States",
    "about": null
   },
   {
@@ -587,5 +730,5 @@
    "zuffa": true
   }
  ],
- "generated": "2027-01-01T09:29:22Z"
+ "generated": "2027-01-02T09:24:24Z"
 }
